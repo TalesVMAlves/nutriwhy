@@ -1,0 +1,62 @@
+# Shared run settings. Identical for every method.
+# Tune only on data/questions/dev.jsonl, with the same budget for all methods.
+
+seed: 42
+
+budget_usd: 1.90          # hard cap on paid calls
+
+scale:                    # reduced to finish all runs in <= 2 h
+  personas: 6
+  test_per_category: 10   # 8 categories -> 80 test questions
+  dev_per_category: 2     # 16 dev questions
+  local_subset_per_category: 3   # gen_open answers 24 test questions
+
+concurrency:
+  api: 8                  # parallel API calls (no Batch API: up to 24 h turnaround)
+  local: 1
+
+decoding:
+  temperature: 0
+  max_output_tokens: 200  # answers, same for every method and generator
+
+llm:
+  max_retries: 6          # retries on transient provider errors (incl. rate limits)
+  retry_backoff_s: 2.0    # exponential backoff 2, 4, 8, 16, 32, 60 s
+  retry_max_backoff_s: 60
+  timeout_s: 120
+
+simulation:
+  start_date: "2026-03-02"
+  end_date: "2026-04-26"   # 8 weeks
+
+agent:                     # Grep and Wiki agents use the same caps
+  max_tool_calls: 10
+  max_tokens_read: 8000
+
+context_budget_tokens: 8000   # RAG / Grep / Wiki; CAG exempt by design
+
+rag:
+  chunk_tokens: 512
+  chunk_overlap: 64
+  keep_whole_below_tokens: 512   # short daily logs are kept as one chunk
+  top_k: 8                       # placeholder; tune on dev in [5, 10]
+  top_k_grid: [5, 8, 10]
+  bm25_weight: 0.5               # hybrid fusion weight; tune on dev
+  rerank: true
+
+repetitions:
+  agentic: 1            # Grep, Wiki on test
+  agentic_dev: 3        # run-to-run variance measured on dev only
+  default: 1
+
+wiki:
+  ingest: weekly        # snapshots on Sundays; every asked_at is a snapshot date
+  lint_after_weeks: [4] # one lint pass per persona, mid-window
+  ingest_max_tokens: 4096
+  lint_max_tokens: 8192   # lint may rewrite several pages
+
+paths:
+  data: data
+  wikis: wikis
+  results: results
+  logs: results/logs

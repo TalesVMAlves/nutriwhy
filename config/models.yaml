@@ -1,0 +1,72 @@
+# Model registry. Every model call goes through src/bench/llm.py using a key below.
+#
+# Fields:
+#   model:   LiteLLM model string, pinned to a dated version (e.g. "provider/name-YYYYMMDD")
+#   family:  vendor family; generators, judges and datagen must come from different families
+#   price_in / price_out / price_cached: USD per 1M tokens (list price, for cost reports)
+#   max_context: context window in tokens (CAG fails explicitly above it)
+#   params:  extra provider kwargs passed to litellm.completion (optional)
+
+generators:
+  gen_open:          # open-weights generator, local via Ollama (digest a80c4f17acd5, Q4_K_M)
+    model: ollama_chat/llama3.2:3b
+    family: llama
+    price_in: 0.0      # local; report hardware + latency instead of USD
+    price_out: 0.0
+    price_cached: 0.0
+    max_context: 16384 # fits the 6 GB GPU with the model; CAG overflows by design
+    params:
+      num_ctx: 16384   # Ollama's default is small and truncates silently
+  gen_prop:          # proprietary generator; also compiles + lints the shared wiki
+    model: openai/gpt-6-luna   # no dated snapshot offered (checked 2026-10-08)
+    family: openai
+    price_in: 0.10
+    price_out: 0.50
+    price_cached: 0.01
+    max_context: 1050000
+    tpm: 2000000       # account rate limit (tokens/min, checked 2026-10-08); cached count too
+    params:
+      reasoning_effort: none   # no hidden reasoning, like llama
+
+judges:              # judge_1 grades all, judge_2 cross-checks
+  judge_1:           # same family as gen_prop: self-preference measured via judge_2
+    model: openai/gpt-6-luna
+    family: openai
+    price_in: 0.10
+    price_out: 0.50
+    price_cached: 0.01
+    max_context: 1050000
+    tpm: 2000000
+    params:
+      reasoning_effort: none
+  judge_2:           # 10% stratified cross-check sample
+    model: anthropic/claude-haiku-4-5
+    family: anthropic
+    price_in: 1.00
+    price_out: 5.00
+    price_cached: 0.10
+    max_context: 200000
+
+datagen:             # renders synthetic records; different family from generators
+  datagen_1:         # writes consult notes and chats only; meals/weigh-ins come from code
+    model: anthropic/claude-haiku-4-5
+    family: anthropic
+    price_in: 1.00
+    price_out: 5.00
+    price_cached: 0.10
+    max_context: 200000
+
+embedding:           # one multilingual model for RAG and any wiki search
+  model: openai/text-embedding-3-small
+  family: openai
+  dim: 1536
+  price_in: 0.02
+
+# Used when running with --mock. Never calls a provider.
+mock:
+  model: mock/echo-v1
+  family: mock
+  price_in: 0.0
+  price_out: 0.0
+  price_cached: 0.0
+  max_context: 200000

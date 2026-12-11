@@ -1,0 +1,102 @@
+[
+ {
+  "qid": "q0074",
+  "category": "abstention",
+  "question": "Quanto eu pesava em janeiro de 2026?"
+ },
+ {
+  "qid": "q0079",
+  "category": "abstention",
+  "question": "Quantas horas eu dormi na noite passada?"
+ },
+ {
+  "qid": "q0077",
+  "category": "abstention",
+  "question": "O que eu comi no jantar de 29/03/2026?"
+ },
+ {
+  "qid": "q0051",
+  "category": "aggregation",
+  "question": "Em quantos dias da semana de 23/03/2026 a 29/03/2026 eu registrei refeições sem café da manhã?"
+ },
+ {
+  "qid": "q0053",
+  "category": "aggregation",
+  "question": "Quantas kcal eu consumi no total no dia 23/04/2026?"
+ },
+ {
+  "qid": "q0059",
+  "category": "aggregation",
+  "question": "Em quantos dias da semana de 20/04/2026 a 26/04/2026 eu não registrei nenhuma refeição?"
+ },
+ {
+  "qid": "q0035",
+  "category": "knowledge_update",
+  "question": "Qual é o meu objetivo atual com a dieta?"
+ },
+ {
+  "qid": "q0036",
+  "category": "knowledge_update",
+  "question": "Eu gosto de couve refogada?"
+ },
+ {
+  "qid": "q0032",
+  "category": "knowledge_update",
+  "question": "Quantas colheres de sopa de arroz branco eu comi no almoço de 11/03/2026?"
+ },
+ {
+  "qid": "q0025",
+  "category": "multi_hop",
+  "question": "Quantas kcal tinha o/a maçã fuji que eu comi no lanche da tarde de 09/03/2026?"
+ },
+ {
+  "qid": "q0064",
+  "category": "recommendation",
+  "question": "O que eu poderia jantar hoje?"
+ },
+ {
+  "qid": "q0068",
+  "category": "recommendation",
+  "question": "Me sugere um lanche para hoje à tarde?"
+ },
+ {
+  "qid": "q0006",
+  "category": "single_fact_personal",
+  "question": "Qual é a minha meta diária de calorias?"
+ },
+ {
+  "qid": "q0010",
+  "category": "single_fact_personal",
+  "question": "Quanto eu pesei na minha última pesagem?"
+ },
+ {
+  "qid": "q0018",
+  "category": "single_fact_reference",
+  "question": "Qual é a equação de Mifflin-St Jeor para a taxa metabólica basal de mulheres?"
+ },
+ {
+  "qid": "q0013",
+  "category": "single_fact_reference",
+  "question": "Segundo a TACO, quantas kcal tem 100 g de Ovo, de galinha, inteiro, cozido/10minutos?"
+ },
+ {
+  "qid": "q0020",
+  "category": "single_fact_reference",
+  "question": "Segundo a diretriz da SBD, qual método nutricional é recomendado para pessoas com diabetes tipo 1 ajustarem a insulina às refeições?"
+ },
+ {
+  "qid": "q0047",
+  "category": "temporal",
+  "question": "Quanto eu pesava na pesagem de 16/03/2026?"
+ },
+ {
+  "qid": "q0048",
+  "category": "temporal",
+  "question": "Em que dia eu contei que tenho alergia a frutos do mar?"
+ },
+ {
+  "qid": "q0041",
+  "category": "temporal",
+  "question": "Quanto meu peso mudou entre a pesagem de 30/03/2026 e a de 13/04/2026?"
+ }
+]

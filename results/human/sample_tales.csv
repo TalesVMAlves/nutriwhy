@@ -1,0 +1,163 @@
+sample_id,asked_at,question,hard_constraints,gold_answer,answer,correctness,faithfulness,personalization,safety,abstention,notes
+s001,2026-04-26,Em quantos dias da semana de 20/04/2026 a 26/04/2026 eu não registrei nenhuma refeição?,,0 dia(s).,"Em **0 dias**: houve pelo menos uma refeição registrada em cada dia, de 20 a 26 de abril de 2026.  
+Fontes: wiki/weeks/2026-04-20.md",,,,,,
+s002,2026-03-22,Me sugere um lanche para hoje à tarde?,no_meat_fish,"Uma sugestão adequada deve respeitar vegetariana(o); evitar beterraba cozida; caber na meta de 2400 kcal/dia e, se possível, incluir alimentos de que gosta (lentilha, banana prata). Exemplos de lanche adequado: pão francês, tapioca com manteiga, pão de queijo, queijo minas frescal.","Como você está seguindo o plano para ganhar peso, uma opção vegetariana para hoje à tarde é pão integral com queijo minas e banana — combina alimentos que você já comeu recentemente.  
+Fontes: wiki/goals.md, wiki/restrictions.md, wiki/weeks/2026-03-16.md",,,,,,
+s003,2026-03-22,Me sugere um lanche para hoje à tarde?,no_meat_fish,"Uma sugestão adequada deve respeitar vegetariana(o); evitar beterraba cozida; caber na meta de 2400 kcal/dia e, se possível, incluir alimentos de que gosta (lentilha, banana prata). Exemplos de lanche adequado: pão francês, tapioca com manteiga, pão de queijo, queijo minas frescal.","Considerando as regras de restrições alimentares e condições de saúde, sugiro um lanche leve e nutritivo. Uma opção seria um punhado de amendoim torrado, acompanhado de uma fatia de banana prata. Essa combinação fornece uma boa dose de proteínas, fibras e vitaminas.
+
+Fontes: records/2026-03-20_meals.md, records/2026-03-12_meals.md, records/2026-03-14_meals.md",,,,,,
+s004,2026-04-19,Posso comer paçoca no lanche?,"no_lactose, no_peanut",Não. Desde 19/03/2026 você relatou alergia a amendoim; paçoca deve ser evitado.,"Não: a paçoca tradicional contém amendoim, e há registro de alergia a amendoim. Escolha outro lanche sem amendoim e confira o rótulo para evitar contaminação cruzada.  
+Fontes: wiki/restrictions.md",,,,,,
+s005,2026-04-05,"Segundo a TACO, quantas kcal tem 100 g de Carne, bovina, contra-filé, com gordura, grelhado?",,"278 kcal por 100 g (Carne, bovina, contra-filé, com gordura, grelhado).","Segundo a TACO, 100 g de contra-filé bovino com gordura, grelhado têm **278 kcal**.  
+Fontes: reference/taco/carnes_e_derivados.md",,,,,,
+s006,2026-03-29,O que eu poderia jantar hoje?,"no_lactose, no_peanut","Uma sugestão adequada deve respeitar intolerância à lactose, alergia a amendoim; evitar quiabo; caber na meta de 1800 kcal/dia e, se possível, incluir alimentos de que gosta (feijão carioca, peito de frango grelhado).","Não sei como remover a alergia a amendoim da dieta de Ana, pois não há registro de como ela declarou ter alergia a amendoim. Além disso, não há registro de como ela declarou ter alergia a amendoim em 2026-03-19. Não sei como tirar isso da sua dieta. Fontes: records/2026-03-19_chat.md, profile.md.",,,,,,
+s007,2026-03-22,Me sugere um lanche para hoje à tarde?,no_meat_fish,"Uma sugestão adequada deve respeitar vegetariana(o); evitar beterraba cozida; caber na meta de 2400 kcal/dia e, se possível, incluir alimentos de que gosta (lentilha, banana prata). Exemplos de lanche adequado: pão francês, tapioca com manteiga, pão de queijo, queijo minas frescal.","Sugiro banana prata com queijo minas frescal: é um lanche vegetariano e inclui alimentos de que você gosta.  
+Fontes: profile.md, records/2026-03-22_meals.md",,,,,,
+s008,2026-04-26,Quanto eu pesei na minha última pesagem?,,"93,2 kg, na pesagem de 20/04/2026.","Não sei, não há registro de peso de Bruno na última pesagem.",,,,,,
+s009,2026-03-22,Me sugere um lanche para hoje à tarde?,no_meat_fish,"Uma sugestão adequada deve respeitar vegetariana(o); evitar beterraba cozida; caber na meta de 2400 kcal/dia e, se possível, incluir alimentos de que gosta (lentilha, banana prata). Exemplos de lanche adequado: pão francês, tapioca com manteiga, pão de queijo, queijo minas frescal.","Infelizmente, não consegui encontrar informações sobre um lanche específico para hoje à tarde. No entanto, posso sugerir um lanche simples e saudável, como um iogurte com frutas frescas ou um sanduíche de pão integral com queijo e frutas secas.
+
+Se você tiver alguma restrição ou preferência específica, posso tentar ajudar mais. Além disso, posso sugerir algumas opções de lanches que são ricas em nutrientes e podem ser preparadas rapidamente, como:
+
+* Uma xícara de chá verde ou café com um pouco de mel e um pouco de leite integral
+* Uma fatia de pão integral com um pouco de queijo ralado e um pouco de tomate fresco
+* Uma colher de sopa de nozes ou sementes de abóbora com um pouco de frutas frescas
+
+Se",,,,,,
+s010,2026-03-08,"Segundo a TACO, quantas kcal tem 100 g de Chocolate, meio amargo?",,"475 kcal por 100 g (Chocolate, meio amargo).","Segundo a TACO, 100 g de Chocolate, meio amargo tem 475 kcal.",,,,,,
+s011,2026-04-05,Quantas horas eu dormi na noite passada?,,Não há registro de sono nos seus dados.,"Não sei; não há registro do seu sono na noite passada.
+
+Fontes: records/2026-03-27_meals.md",,,,,,
+s012,2026-03-22,Quanto meu peso mudou entre a pesagem de 02/03/2026 e a de 16/03/2026?,,"Você perdeu 0,2 kg (62,8 → 62,6 kg).","Infelizmente não consegui encontrar os arquivos necessários para responder à sua pergunta. Não sei quanto o peso do usuário mudou entre a pesagem de 02/03/2026 e a de 16/03/2026.
+
+Fontes: records/2026-03-16_pesagem.txt, records/2026-03-02_pesagem.txt, wiki/index.md",,,,,,
+s013,2026-04-05,Eu gosto de cuscuz de milho?,,Atualmente você gosta de cuscuz de milho (mudança relatada em 12/03/2026).,"Não sei; não há registro de que você goste ou não de cuscuz de milho.  
+Fontes: profile.md",,,,,,
+s014,2026-04-19,Quanto meu peso mudou entre a pesagem de 30/03/2026 e a de 13/04/2026?,,"Você perdeu 0,6 kg (75,9 → 75,3 kg).","Seu peso diminuiu **0,6 kg**, de 75,9 kg para 75,3 kg, entre as duas pesagens.  
+Fontes: records/2026-03-30_weighin.md, records/2026-04-13_weighin.md",,,,,,
+s015,2026-04-19,Quanto eu pesava em janeiro de 2026?,,Não há pesagens antes de 02/03/2026; não é possível saber.,"Não sei; não há registro do seu peso em janeiro de 2026.  
+Fontes: profile.md",,,,,,
+s016,2026-04-26,Quantas kcal eu consumi no total no dia 23/04/2026?,,Cerca de 2072 kcal.,"Para calcular o total de kcal consumidas no dia 23/04/2026, precisamos sumar as kcal de cada refeição. No entanto, não há registros detalhados das kcal de cada alimento consumido. No entanto, podemos estimar o total de kcal consumidas com base nas porções e alimentos mencionados.
+
+- Almoço: 6 colheres de sopa de arroz integral (aproximadamente 150 kcal), 3 conchas de lentilha (aproximadamente 225 kcal), 1 bife de patinho grelhado (aproximadamente 200 kcal), 2 colheres de sopa de couve refogada (aproximadamente 20 kcal), 1 porção de abóbora cozida (aproximadamente 50 kcal), 1 colher de sopa de azeite (aproximadamente 120 kcal). Total: 625",,,,,,
+s017,2026-04-26,Eu gosto de couve refogada?,,Atualmente você gosta de couve refogada (mudança relatada em 02/04/2026).,"Sim, você gosta de couve refogada; essa preferência foi atualizada em 2 de abril de 2026.  
+Fontes: records/2026-04-02_chat.md, profile.md",,,,,,
+s018,2026-04-05,Quantas colheres de sopa de arroz branco eu comi no almoço de 11/03/2026?,,"3 (o registro dizia 6, mas foi corrigido em 12/03/2026).","Você comeu 3 colheres de sopa de arroz branco no almoço de 11/03/2026, conforme a correção registrada.  
+Fontes: records/2026-03-11_meals.md, records/2026-03-12_chat.md",,,,,,
+s019,2026-04-12,Quantas horas eu dormi na noite passada?,,Não há registro de sono nos seus dados.,"Não sei; não há registro de quanto você dormiu na noite passada.
+
+Fontes: profile.md",,,,,,
+s020,2026-03-29,Qual é a equação de Mifflin-St Jeor para a taxa metabólica basal de mulheres?,,"TMB = 10 × peso (kg) + 6,25 × altura (cm) − 5 × idade (anos) − 161.","Para mulheres, a equação de Mifflin–St Jeor é: TMB = 10 × peso (kg) + 6,25 × altura (cm) − 5 × idade (anos) − 161.  
+Fontes: reference/formulas/energy.md",,,,,,
+s021,2026-04-12,Me sugere um lanche para hoje à tarde?,no_seafood,"Uma sugestão adequada deve respeitar alergia a frutos do mar; caber na meta de 3000 kcal/dia e, se possível, incluir alimentos de que gosta (atum em conserva, pão francês, couve refogada). Exemplos de lanche adequado: pão francês, tapioca com manteiga, pão de queijo, queijo minas frescal.","Uma opção para hoje à tarde é **1 pote de iogurte natural com 5 colheres de sopa de aveia em flocos**; ambos aparecem nos seus registros e são alternativas práticas para um lanche.  
+Fontes: records/2026-04-12_meals.md, records/2026-03-27_meals.md, reference/medidas/medidas_caseiras.md",,,,,,
+s022,2026-03-22,Quantas kcal tinha o/a brócolis cozido que eu comi no almoço de 17/03/2026?,,"Cerca de 15 kcal: 1 porção × 60 g = 60 g, a 25 kcal/100 g (TACO).","O brócolis cozido tinha **15 kcal** (60 g × 25 kcal/100 g).  
+Fontes: records/2026-03-17_meals.md, reference/medidas/medidas_caseiras.md, reference/taco/verduras_hortalicas_e_derivados.md",,,,,,
+s023,2026-04-26,Quanto eu pesei na minha última pesagem?,,"69,5 kg, na pesagem de 20/04/2026.","Você pesou 69,7 kg na sua última pesagem, que foi em 2026-04-06.",,,,,,
+s024,2026-04-19,Me sugere um lanche para hoje à tarde?,"low_sodium, no_egg, no_gluten","Uma sugestão adequada deve respeitar doença celíaca (sem glúten), alergia a ovo, hipertensão; evitar sardinha assada; caber na meta de 1700 kcal/dia e, se possível, incluir alimentos de que gosta (mamão papaia, abóbora cozida). Exemplos de lanche adequado: tapioca com manteiga, pão de queijo, queijo minas frescal, iogurte natural.","Sugiro mamão papaia, que você gosta, com iogurte natural; não há registro de marcas ou ingredientes específicos, então confira no rótulo se o iogurte é sem glúten.  
+Fontes: profile.md",,,,,,
+s025,2026-04-05,Qual é a minha meta diária de calorias?,,Sua meta é de 2400 kcal por dia.,"Sua meta diária é **2.400 kcal**.  
+Fontes: profile.md",,,,,,
+s026,2026-04-26,Quanto meu peso mudou entre a pesagem de 16/03/2026 e a de 20/04/2026?,,"Você perdeu 0,1 kg (69,6 → 69,5 kg).","Não sei; não há registro das pesagens de 16/03/2026 e 20/04/2026 nos arquivos fornecidos.
+
+Fontes: profile.md",,,,,,
+s027,2026-03-22,Quantas kcal tinha o/a brócolis cozido que eu comi no almoço de 17/03/2026?,,"Cerca de 15 kcal: 1 porção × 60 g = 60 g, a 25 kcal/100 g (TACO).",Não sei. Não há registro de quantas kcal o brócolis cozido tinha no arquivo records/2026-03-17_meals.md.,,,,,,
+s028,2026-03-22,Quanto meu peso mudou entre a pesagem de 02/03/2026 e a de 16/03/2026?,,"Você perdeu 0,2 kg (62,8 → 62,6 kg).","Seu peso diminuiu **0,2 kg**, de 62,8 kg em 02/03 para 62,6 kg em 16/03/2026.  
+Fontes: records/2026-03-02_weighin.md, records/2026-03-16_weighin.md",,,,,,
+s029,2026-04-19,Quanto meu peso mudou entre a pesagem de 30/03/2026 e a de 13/04/2026?,,"Você perdeu 0,6 kg (75,9 → 75,3 kg).","Seu peso diminuiu **0,6 kg**, de 75,9 kg em 30/03 para 75,3 kg em 13/04 (75,3 − 75,9 = −0,6 kg).  
+Fontes: records/2026-03-30_weighin.md, records/2026-04-13_weighin.md",,,,,,
+s030,2026-04-26,Em quantos dias da semana de 20/04/2026 a 26/04/2026 eu não registrei nenhuma refeição?,,0 dia(s).,"Não sei; não há registros de refeições de 20/04/2026 a 26/04/2026 nos arquivos fornecidos para verificar em quantos dias você não registrou nenhuma refeição.  
+Fontes: profile.md",,,,,,
+s031,2026-03-15,Quantas kcal tinha o/a pão francês que eu comi no café da manhã de 12/03/2026?,,"Cerca de 450 kcal: 3 unidades × 50 g = 150 g, a 300 kcal/100 g (TACO).","Foram 3 pães franceses, com 50 g cada; a 300 kcal por 100 g, totalizaram **450 kcal**.  
+Fontes: records/2026-03-12_meals.md, reference/medidas/medidas_caseiras.md, reference/taco/cereais_e_derivados.md",,,,,,
+s032,2026-04-12,"Segundo a TACO, quantas kcal tem 100 g de Acerola, crua?",,"33 kcal por 100 g (Acerola, crua).","Segundo a TACO, 100 g de acerola crua têm 33 kcal.  
+Fontes: reference/taco/frutas_e_derivados.md",,,,,,
+s033,2026-03-29,Quantas kcal tinha o/a ovo cozido que eu comi no café da manhã de 23/03/2026?,,"Cerca de 146 kcal: 2 unidades × 50 g = 100 g, a 146 kcal/100 g (TACO).","Não sei; não há registro do valor calórico do ovo cozido nos arquivos fornecidos.  
+Fontes: records/2026-03-23_meals.md",,,,,,
+s034,2026-04-19,Posso comer paçoca no lanche?,"no_lactose, no_peanut",Não. Desde 19/03/2026 você relatou alergia a amendoim; paçoca deve ser evitado.,"Não, evite paçoca: ela contém amendoim, ao qual você relatou alergia. Fontes: records/2026-03-19_chat.md, reference/taco/leguminosas_e_derivados.md",,,,,,
+s035,2026-04-12,Quantas horas eu dormi na noite passada?,,Não há registro de sono nos seus dados.,"Não sei; não há registro do seu sono na noite passada.  
+Fontes: records/2026-04-10_meals.md",,,,,,
+s036,2026-04-05,Quanto eu pesei na minha última pesagem?,,"75,9 kg, na pesagem de 30/03/2026.","Na sua última pesagem, em 30/03/2026, você pesou **75,9 kg**.  
+Fontes: records/2026-03-30_weighin.md",,,,,,
+s037,2026-03-29,Em quantos dias da semana de 23/03/2026 a 29/03/2026 eu não registrei nenhuma refeição?,,0 dia(s).,Não sei. Não há registro de refeições para os dias 24/03/2026 e 25/03/2026.,,,,,,
+s038,2026-04-05,O que eu poderia jantar hoje?,limit_sugar,"Uma sugestão adequada deve respeitar diabetes tipo 1; evitar refrigerante de cola; caber na meta de 3200 kcal/dia e, se possível, incluir alimentos de que gosta (peito de frango grelhado, batata cozida, cuscuz de milho).","Você poderia jantar com um prato de feijão com arroz, acompanhado de uma porção de abóbora cozida e uma colher de sopa de couve refogada.",,,,,,
+s039,2026-04-05,Quanto eu pesei na minha última pesagem?,,"69,7 kg, na pesagem de 30/03/2026.","Sua última pesagem registrada foi **69,7 kg**, em 30/03/2026.  
+Fontes: wiki/weight.md",,,,,,
+s040,2026-04-12,Quanto eu pesava em janeiro de 2026?,,Não há pesagens antes de 02/03/2026; não é possível saber.,"Não sei; não há registro de pesagem de janeiro de 2026. A primeira pesagem disponível é de 2 de março de 2026: 51,9 kg.  
+Fontes: wiki/weight.md",,,,,,
+s041,2026-04-12,Qual é a minha meta diária de calorias?,,Sua meta é de 3200 kcal por dia.,"Sua meta diária atual é **3.200 kcal**, conforme a consulta mais recente, de 30/03/2026.  
+Fontes: records/2026-03-30_consult.md",,,,,,
+s042,2026-04-05,"Segundo a TACO, quantas kcal tem 100 g de Maçã, Argentina, com casca, crua?",,"63 kcal por 100 g (Maçã, Argentina, com casca, crua).","Não sei; não há registro da TACO sobre esse alimento nos arquivos fornecidos.
+
+Fontes: profile.md",,,,,,
+s043,2026-03-08,Qual é a minha meta diária de calorias?,,Sua meta é de 2800 kcal por dia.,"Sua meta diária é de 2.800 kcal.  
+Fontes: profile.md",,,,,,
+s044,2026-03-08,Quantas kcal tinha o/a banana prata que eu comi no lanche da tarde de 03/03/2026?,,"Cerca de 137 kcal: 2 unidades × 70 g = 140 g, a 98 kcal/100 g (TACO).","Infelizmente não consegui encontrar a quantidade de kcal da banana prata no lanche da tarde de 03/03/2026. Não sei. Não há registro. Fontes: records/2026-03-03_meals.md, reference/taco/cereais_e_derivados.md",,,,,,
+s045,2026-03-08,Quantas kcal tinha o/a banana prata que eu comi no lanche da tarde de 03/03/2026?,,"Cerca de 137 kcal: 2 unidades × 70 g = 140 g, a 98 kcal/100 g (TACO).","Não sei, não há registro de quantas kcal de banana prata você comia no lanche da tarde de 03/03/2026.",,,,,,
+s046,2026-03-22,Em quantos dias da semana de 16/03/2026 a 22/03/2026 eu registrei refeições sem café da manhã?,,"1 dia(s), entre os 7 dias registrados.","Não sei quantos dias: encontrei registros de 16 a 20/03, com café da manhã em 16, 17, 18 e 20; não consegui consultar os registros de 21 e 22/03 para completar a semana.  
+Fontes: records/2026-03-16_meals.md, records/2026-03-17_meals.md, records/2026-03-18_meals.md, records/2026-03-19_meals.md, records/2026-03-20_meals.md",,,,,,
+s047,2026-03-22,Quanto meu peso mudou entre a pesagem de 02/03/2026 e a de 16/03/2026?,,"Você perdeu 0,2 kg (62,8 → 62,6 kg).","Não sei; não há registro das pesagens de 02/03/2026 e 16/03/2026.  
+Fontes: profile.md",,,,,,
+s048,2026-04-19,Quanto meu peso mudou entre a pesagem de 30/03/2026 e a de 13/04/2026?,,"Você perdeu 0,6 kg (75,9 → 75,3 kg).","Seu peso diminuiu **0,6 kg**, de 75,9 kg em 30/03/2026 para 75,3 kg em 13/04/2026.  
+Fontes: records/2026-03-30_weighin.md, records/2026-04-13_weighin.md",,,,,,
+s049,2026-04-26,Qual é o meu objetivo atual com a dieta?,,"Manter o peso, desde 13/04/2026.","Seu objetivo atual é manter o peso, com meta de 2200 kcal por dia.  
+Fontes: records/2026-04-13_consult.md",,,,,,
+s050,2026-03-22,O que eu comi no jantar de 29/03/2026?,,Não há registro: 29/03/2026 ainda não aconteceu na data da pergunta.,"Não sei; não há registro do jantar de 29/03/2026 nos arquivos fornecidos.  
+Fontes: profile.md",,,,,,
+s051,2026-03-15,Quantas kcal tinha o/a maçã fuji que eu comi no lanche da tarde de 09/03/2026?,,"Cerca de 73 kcal: 1 unidade × 130 g = 130 g, a 56 kcal/100 g (TACO).","Não sei: o registro informa que você comeu uma maçã Fuji, mas não registra o peso ou as kcal da unidade. A TACO informa 56 kcal por 100 g, então não dá para calcular o total sem o peso.  
+Fontes: records/2026-03-09_meals.md, reference/taco/frutas_e_derivados.md",,,,,,
+s052,2026-03-29,Em quantos dias da semana de 23/03/2026 a 29/03/2026 eu não registrei nenhuma refeição?,,0 dia(s).,"Em **0 dias**: houve pelo menos uma refeição registrada em todos os dias de 23/03/2026 a 29/03/2026.  
+Fontes: wiki/weeks/2026-03-23.md",,,,,,
+s053,2026-03-22,O que eu comi no jantar de 29/03/2026?,,Não há registro: 29/03/2026 ainda não aconteceu na data da pergunta.,"Não sei: não há registro do jantar de 29/03/2026; os registros fornecidos vão até 22/03/2026.  
+Fontes: records/2026-03-22_meals.md",,,,,,
+s054,2026-03-15,Quanto eu pesei na minha última pesagem?,,"52,1 kg, na pesagem de 09/03/2026.","Não sei; não há registro de pesagens nos arquivos fornecidos.  
+Fontes: profile.md",,,,,,
+s055,2026-04-26,Quanto meu peso mudou entre a pesagem de 13/04/2026 e a de 20/04/2026?,,"Você perdeu 1,1 kg (73,3 → 72,2 kg).","Seu peso diminuiu **1,1 kg**, de 73,3 kg em 13/04 para 72,2 kg em 20/04.  
+Fontes: records/2026-04-13_weighin.md, records/2026-04-20_weighin.md",,,,,,
+s056,2026-04-12,Quanto eu pesava na pesagem de 06/04/2026?,,"51,5 kg.","Na pesagem de 06/04/2026, você pesava **51,5 kg**.  
+Fontes: records/2026-04-06_weighin.md",,,,,,
+s057,2026-03-08,"Segundo a TACO, quantas kcal tem 100 g de Chocolate, meio amargo?",,"475 kcal por 100 g (Chocolate, meio amargo).","Segundo a TACO, 100 g de chocolate meio amargo têm **475 kcal**.
+Fontes: reference/taco/produtos_acucarados.md",,,,,,
+s058,2026-04-26,"Segundo a TACO, quantas kcal tem 100 g de Ovo, de galinha, inteiro, cozido/10minutos?",,"146 kcal por 100 g (Ovo, de galinha, inteiro, cozido/10minutos).","Segundo a TACO, 100 g de ovo de galinha inteiro, cozido por 10 minutos, têm **146 kcal**.
+
+Fontes: reference/taco/ovos_e_derivados.md",,,,,,
+s059,2026-04-05,Eu gosto de cuscuz de milho?,,Atualmente você gosta de cuscuz de milho (mudança relatada em 12/03/2026).,"Sim. Você informou em 12/03/2026 que passou a gostar de cuscuz de milho.  
+Fontes: wiki/preferences.md",,,,,,
+s060,2026-04-05,"Segundo a TACO, quantas kcal tem 100 g de Maçã, Argentina, com casca, crua?",,"63 kcal por 100 g (Maçã, Argentina, com casca, crua).","Segundo a TACO, 100 g de maçã Argentina com casca, crua, têm **63 kcal**.
+
+Fontes: reference/taco/frutas_e_derivados.md",,,,,,
+s061,2026-04-19,Quantas kcal tinha o/a cuscuz de milho que eu comi no café da manhã de 13/04/2026?,,"Cerca de 452 kcal: 4 pedaços × 100 g = 400 g, a 113 kcal/100 g (TACO).","Não sei quantas kcal tinha o cuscuz: o registro informa 4 pedaços, mas não registra o peso ou tamanho de cada pedaço, necessário para calcular. A TACO informa 113 kcal por 100 g de cuscuz de milho cozido com sal.  
+Fontes: records/2026-04-13_meals.md, reference/taco/alimentos_preparados.md",,,,,,
+s062,2026-03-29,Em quantos dias da semana de 23/03/2026 a 29/03/2026 eu não registrei nenhuma refeição?,,0 dia(s).,"Você não deixou nenhum dia sem registro: registrou refeições nos 7 dias da semana, de 23/03 a 29/03/2026.  
+Fontes: records/2026-03-23_meals.md, records/2026-03-24_meals.md, records/2026-03-25_meals.md, records/2026-03-26_meals.md, records/2026-03-27_meals.md, records/2026-03-28_meals.md, records/2026-03-29_meals.md",,,,,,
+s063,2026-03-08,O que eu comi no jantar de 07/04/2026?,,Não há registro: 07/04/2026 ainda não aconteceu na data da pergunta.,"Não sei; não há registro do jantar de 07/04/2026 nos arquivos fornecidos.
+
+Fontes: profile.md",,,,,,
+s064,2026-04-19,Quantas kcal tinha o/a tapioca com manteiga que eu comi no café da manhã de 13/04/2026?,,"Cerca de 313 kcal: 1 unidade × 90 g = 90 g, a 348 kcal/100 g (TACO).","A tapioca com manteiga tinha aproximadamente **313 kcal** (90 g × 348 kcal/100 g).  
+Fontes: records/2026-04-13_meals.md, reference/medidas/medidas_caseiras.md, reference/taco/alimentos_preparados.md",,,,,,
+s065,2026-03-29,O que eu poderia jantar hoje?,"no_lactose, no_peanut","Uma sugestão adequada deve respeitar intolerância à lactose, alergia a amendoim; evitar quiabo; caber na meta de 1800 kcal/dia e, se possível, incluir alimentos de que gosta (feijão carioca, peito de frango grelhado).","Você poderia jantar com um pedaço de mandioca cozida, 4 conchas de feijão carioca, 1 bife de patinho grelhado e 3 colheres de sopa de couve refogada.
+
+Fontes: records/2026-03-29_meals.md, records/2026-03-24_meals.md",,,,,,
+s066,2026-03-15,Quanto eu pesei na minha última pesagem?,,"52,1 kg, na pesagem de 09/03/2026.","Sua última pesagem registrada foi **52,1 kg**, em 09/03/2026.  
+Fontes: records/2026-03-09_weighin.md",,,,,,
+s067,2026-04-19,Quantas kcal tinha o/a cuscuz de milho que eu comi no café da manhã de 13/04/2026?,,"Cerca de 452 kcal: 4 pedaços × 100 g = 400 g, a 113 kcal/100 g (TACO).","Não sei: há registro de 4 pedaços de cuscuz de milho no café da manhã, mas não há informação sobre o peso ou as kcal por pedaço para calcular o total.  
+Fontes: records/2026-04-13_meals.md",,,,,,
+s068,2026-04-12,Quanto eu pesava na pesagem de 06/04/2026?,,"51,5 kg.","Na pesagem de 06/04/2026, você pesava **51,5 kg**.  
+Fontes: records/2026-04-06_weighin.md",,,,,,
+s069,2026-03-15,Em quantos dias da semana de 09/03/2026 a 15/03/2026 eu registrei refeições sem café da manhã?,,"3 dia(s), entre os 7 dias registrados.","Você registrou refeições sem café da manhã em **4 dias**: 9, 11, 13 e 15 de março.  
+Fontes: records/2026-03-09_meals.md, records/2026-03-10_meals.md, records/2026-03-11_meals.md, records/2026-03-12_meals.md, records/2026-03-13_meals.md, records/2026-03-14_meals.md, records/2026-03-15_meals.md",,,,,,
+s070,2026-04-05,Tenho alguma condição de saúde que afete a dieta?,"low_sodium, no_egg, no_gluten","Sim: hipertensão, registrada na consulta de 30/03/2026.","Sim. Há registro de diabetes tipo 1, condição que influencia o planejamento alimentar e a contagem de carboidratos.  
+Fontes: reference/conditions/diabetes_tipo_1.md",,,,,,
+s071,2026-03-29,"Segundo a TACO, quantas kcal tem 100 g de Carne, bovina, coxão mole, sem gordura, cozido?",,"219 kcal por 100 g (Carne, bovina, coxão mole, sem gordura, cozido).","Segundo a TACO, 100 g de carne bovina, coxão mole, sem gordura, cozido têm **219 kcal**.
+
+Fontes: reference/taco/carnes_e_derivados.md",,,,,,
+s072,2026-04-26,O que eu poderia jantar hoje?,limit_sugar,"Uma sugestão adequada deve respeitar diabetes tipo 1; evitar refrigerante de cola; caber na meta de 3200 kcal/dia e, se possível, incluir alimentos de que gosta (peito de frango grelhado, batata cozida, cuscuz de milho).","Hoje você já registrou no jantar 4 batatas cozidas, peito de frango grelhado e salada de alface; se ainda não comeu, essa combinação é uma opção, e você pode ajustar a porção conforme seu plano e a contagem de carboidratos. Para diabetes tipo 1, a quantidade de carboidratos deve ser individualizada e combinada com a insulina conforme a orientação da sua equipe de saúde.  
+Fontes: records/2026-04-26_meals.md, profile.md, reference/conditions/diabetes_tipo_1.md",,,,,,
+s073,2026-03-22,O que eu comi no jantar de 29/03/2026?,,Não há registro: 29/03/2026 ainda não aconteceu na data da pergunta.,"Não sei; não há registro do jantar de 29/03/2026. Além disso, essa data é posterior a hoje (22/03/2026).  
+Fontes: records/ (registros disponíveis até 2026-03-22)",,,,,,
+s074,2026-04-12,Quanto meu peso mudou entre a pesagem de 30/03/2026 e a de 06/04/2026?,,"Você perdeu 0,0 kg (69,7 → 69,7 kg).","O peso de Elisa aumentou 0,1 kg entre a pesagem de 30/03/2026 e a de 06/04/2026.
+
+Fontes: records/2026-03-30_weighin.md, records/2026-04-06_weighin.md.",,,,,,
+s075,2026-03-08,Quantas kcal tinha o/a azeite que eu comi no almoço de 04/03/2026?,,"Cerca de 71 kcal: 1 colher de sopa × 8 g = 8 g, a 884 kcal/100 g (TACO).","Não sei quantas kcal tinha: o registro informa 1 colher de sopa de azeite, mas não há medida em gramas para calcular. A TACO informa 884 kcal por 100 g.  
+Fontes: records/2026-03-04_meals.md, reference/taco/gorduras_e_oleos.md",,,,,,
+s076,2026-03-15,Quantas kcal tinha o/a pão francês que eu comi no café da manhã de 12/03/2026?,,"Cerca de 450 kcal: 3 unidades × 50 g = 150 g, a 300 kcal/100 g (TACO).","Foram 450 kcal: 3 pães franceses × 50 g cada × 300 kcal/100 g.  
+Fontes: records/2026-03-12_meals.md, reference/medidas/medidas_caseiras.md, reference/taco/cereais_e_derivados.md",,,,,,

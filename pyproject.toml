@@ -1,0 +1,45 @@
+[project]
+name = "llm-wiki-bench"
+version = "0.1.0"
+description = "LLM Wiki vs. RAG/CAG/Grep/Closed-book on personal nutrition data (IMD/UFRN)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "litellm>=1.50",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "chromadb>=1.5.9",
+    "rank-bm25>=0.2.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "matplotlib>=3.11.2",
+    "pyarrow>=25.0.1",
+    "wordcloud>=1.9.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "bench"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]  # formatter enforces length; long Portuguese string literals stay intact
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,5188 @@
+{
+ "pid": "p01",
+ "facts": [
+  {
+   "fact_id": "p01-f001",
+   "attribute": "goal",
+   "value": "lose",
+   "valid_from": "2026-03-02",
+   "valid_to": null,
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f002",
+   "attribute": "kcal_target",
+   "value": 1800,
+   "valid_from": "2026-03-02",
+   "valid_to": "2026-03-30",
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f003",
+   "attribute": "restriction",
+   "value": "lactose_intolerance",
+   "valid_from": "2026-03-02",
+   "valid_to": null,
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f004",
+   "attribute": "likes",
+   "value": "feijao",
+   "valid_from": "2026-03-02",
+   "valid_to": null,
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f005",
+   "attribute": "likes",
+   "value": "frango",
+   "valid_from": "2026-03-02",
+   "valid_to": null,
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f006",
+   "attribute": "dislikes",
+   "value": "quiabo",
+   "valid_from": "2026-03-02",
+   "valid_to": null,
+   "source_file": "profile.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f007",
+   "attribute": "weight_kg",
+   "value": 78.0,
+   "valid_from": "2026-03-02",
+   "valid_to": "2026-03-09",
+   "source_file": "records/2026-03-02_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f008",
+   "attribute": "weight_kg",
+   "value": 77.4,
+   "valid_from": "2026-03-09",
+   "valid_to": "2026-03-16",
+   "source_file": "records/2026-03-09_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f009",
+   "attribute": "correction",
+   "value": {
+    "meal_date": "2026-03-11",
+    "food": "arroz",
+    "meal": "lunch",
+    "wrong": 6,
+    "right": 3
+   },
+   "valid_from": "2026-03-12",
+   "valid_to": null,
+   "source_file": "records/2026-03-12_chat.md",
+   "event": "corrected_entry"
+  },
+  {
+   "fact_id": "p01-f010",
+   "attribute": "weight_kg",
+   "value": 77.0,
+   "valid_from": "2026-03-16",
+   "valid_to": "2026-03-23",
+   "source_file": "records/2026-03-16_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f011",
+   "attribute": "allergy",
+   "value": "amendoim",
+   "valid_from": "2026-03-19",
+   "valid_to": null,
+   "source_file": "records/2026-03-19_chat.md",
+   "event": "new_allergy"
+  },
+  {
+   "fact_id": "p01-f012",
+   "attribute": "weight_kg",
+   "value": 76.7,
+   "valid_from": "2026-03-23",
+   "valid_to": "2026-03-30",
+   "source_file": "records/2026-03-23_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f013",
+   "attribute": "kcal_target",
+   "value": 1600,
+   "valid_from": "2026-03-30",
+   "valid_to": null,
+   "source_file": "records/2026-03-30_consult.md",
+   "event": "target_change"
+  },
+  {
+   "fact_id": "p01-f014",
+   "attribute": "weight_kg",
+   "value": 75.9,
+   "valid_from": "2026-03-30",
+   "valid_to": "2026-04-06",
+   "source_file": "records/2026-03-30_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f015",
+   "attribute": "plateau",
+   "value": {
+    "from": "2026-04-06",
+    "until": "2026-04-26"
+   },
+   "valid_from": "2026-04-06",
+   "valid_to": null,
+   "source_file": "",
+   "event": "plateau"
+  },
+  {
+   "fact_id": "p01-f016",
+   "attribute": "weight_kg",
+   "value": 75.6,
+   "valid_from": "2026-04-06",
+   "valid_to": "2026-04-13",
+   "source_file": "records/2026-04-06_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f017",
+   "attribute": "weight_kg",
+   "value": 75.3,
+   "valid_from": "2026-04-13",
+   "valid_to": "2026-04-20",
+   "source_file": "records/2026-04-13_weighin.md",
+   "event": null
+  },
+  {
+   "fact_id": "p01-f018",
+   "attribute": "weight_kg",
+   "value": 75.4,
+   "valid_from": "2026-04-20",
+   "valid_to": null,
+   "source_file": "records/2026-04-20_weighin.md",
+   "event": null
+  }
+ ],
+ "daily": [
+  {
+   "date": "2026-03-02",
+   "logged": true,
+   "kcal": 2032,
+   "protein_g": 107.3,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 78.0,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-03",
+   "logged": true,
+   "kcal": 1872,
+   "protein_g": 102.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-04",
+   "logged": true,
+   "kcal": 1006,
+   "protein_g": 87.0,
+   "meals_logged": 2,
+   "skipped_breakfast": true,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-05",
+   "logged": true,
+   "kcal": 1993,
+   "protein_g": 117.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-06",
+   "logged": true,
+   "kcal": 1628,
+   "protein_g": 107.2,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": true,
+   "travel": false
+  },
+  {
+   "date": "2026-03-07",
+   "logged": true,
+   "kcal": 1485,
+   "protein_g": 108.4,
+   "meals_logged": 3,
+   "skipped_breakfast": true,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-08",
+   "logged": true,
+   "kcal": 1853,
+   "protein_g": 111.7,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-09",
+   "logged": true,
+   "kcal": 1769,
+   "protein_g": 114.2,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 77.4,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-10",
+   "logged": true,
+   "kcal": 1924,
+   "protein_g": 89.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-11",
+   "logged": true,
+   "kcal": 1641,
+   "protein_g": 80.1,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-12",
+   "logged": true,
+   "kcal": 1586,
+   "protein_g": 91.6,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-13",
+   "logged": true,
+   "kcal": 1900,
+   "protein_g": 145.5,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-14",
+   "logged": true,
+   "kcal": 1847,
+   "protein_g": 98.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-15",
+   "logged": true,
+   "kcal": 1780,
+   "protein_g": 101.8,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-16",
+   "logged": true,
+   "kcal": 1882,
+   "protein_g": 121.3,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 77.0,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-17",
+   "logged": true,
+   "kcal": 1874,
+   "protein_g": 104.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-18",
+   "logged": true,
+   "kcal": 1724,
+   "protein_g": 89.7,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-19",
+   "logged": true,
+   "kcal": 1558,
+   "protein_g": 107.4,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-20",
+   "logged": true,
+   "kcal": 1628,
+   "protein_g": 116.5,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-21",
+   "logged": true,
+   "kcal": 1850,
+   "protein_g": 117.0,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-22",
+   "logged": true,
+   "kcal": 1783,
+   "protein_g": 109.9,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-23",
+   "logged": true,
+   "kcal": 2012,
+   "protein_g": 85.4,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": 76.7,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-24",
+   "logged": true,
+   "kcal": 1565,
+   "protein_g": 116.9,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-25",
+   "logged": true,
+   "kcal": 1845,
+   "protein_g": 116.6,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-26",
+   "logged": true,
+   "kcal": 1673,
+   "protein_g": 91.7,
+   "meals_logged": 3,
+   "skipped_breakfast": true,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-27",
+   "logged": true,
+   "kcal": 1857,
+   "protein_g": 114.2,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-28",
+   "logged": true,
+   "kcal": 1811,
+   "protein_g": 140.8,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-29",
+   "logged": true,
+   "kcal": 1378,
+   "protein_g": 47.7,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-30",
+   "logged": true,
+   "kcal": 1434,
+   "protein_g": 100.4,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 75.9,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-03-31",
+   "logged": false,
+   "kcal": null,
+   "protein_g": null,
+   "meals_logged": 0,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-01",
+   "logged": true,
+   "kcal": 1641,
+   "protein_g": 84.9,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-02",
+   "logged": true,
+   "kcal": 1593,
+   "protein_g": 89.4,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-03",
+   "logged": true,
+   "kcal": 1569,
+   "protein_g": 113.1,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-04",
+   "logged": true,
+   "kcal": 1465,
+   "protein_g": 86.9,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-05",
+   "logged": true,
+   "kcal": 1723,
+   "protein_g": 101.6,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-06",
+   "logged": true,
+   "kcal": 1468,
+   "protein_g": 100.6,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": 75.6,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-07",
+   "logged": true,
+   "kcal": 1595,
+   "protein_g": 81.5,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-08",
+   "logged": true,
+   "kcal": 1669,
+   "protein_g": 87.3,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-09",
+   "logged": true,
+   "kcal": 1516,
+   "protein_g": 95.9,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-10",
+   "logged": true,
+   "kcal": 1672,
+   "protein_g": 126.7,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-11",
+   "logged": true,
+   "kcal": 1855,
+   "protein_g": 98.5,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-12",
+   "logged": true,
+   "kcal": 1319,
+   "protein_g": 93.9,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-13",
+   "logged": true,
+   "kcal": 1624,
+   "protein_g": 88.0,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 75.3,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-14",
+   "logged": true,
+   "kcal": 1659,
+   "protein_g": 114.8,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-15",
+   "logged": true,
+   "kcal": 1637,
+   "protein_g": 106.4,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-16",
+   "logged": true,
+   "kcal": 1585,
+   "protein_g": 114.6,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-17",
+   "logged": true,
+   "kcal": 1445,
+   "protein_g": 96.8,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-18",
+   "logged": true,
+   "kcal": 1580,
+   "protein_g": 115.4,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-19",
+   "logged": true,
+   "kcal": 1564,
+   "protein_g": 94.0,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-20",
+   "logged": true,
+   "kcal": 1721,
+   "protein_g": 110.8,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": 75.4,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-21",
+   "logged": true,
+   "kcal": 1506,
+   "protein_g": 51.7,
+   "meals_logged": 3,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-22",
+   "logged": true,
+   "kcal": 1465,
+   "protein_g": 97.8,
+   "meals_logged": 3,
+   "skipped_breakfast": true,
+   "weight_kg": null,
+   "vague": true,
+   "travel": false
+  },
+  {
+   "date": "2026-04-23",
+   "logged": true,
+   "kcal": 1785,
+   "protein_g": 81.6,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-24",
+   "logged": false,
+   "kcal": null,
+   "protein_g": null,
+   "meals_logged": 0,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-25",
+   "logged": true,
+   "kcal": 1547,
+   "protein_g": 99.4,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  },
+  {
+   "date": "2026-04-26",
+   "logged": true,
+   "kcal": 1475,
+   "protein_g": 61.9,
+   "meals_logged": 4,
+   "skipped_breakfast": false,
+   "weight_kg": null,
+   "vague": false,
+   "travel": false
+  }
+ ],
+ "meals": {
+  "2026-03-02": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     },
+     {
+      "food": "biscoito",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-03": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 7
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-04": [
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-05": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "amendoim",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-06": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 1
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "banana",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     },
+     {
+      "food": "azeite",
+      "qty": 1,
+      "vague": true
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "amendoim",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-03-07": [
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 10
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-08": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "banana",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-09": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "laranja",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-10": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "biscoito",
+      "qty": 6
+     },
+     {
+      "food": "castanha",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "hamburguer",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-11": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 3
+     },
+     {
+      "food": "banana",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 3,
+      "written_qty": 6,
+      "locked": true
+     },
+     {
+      "food": "arroz_integral",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 2
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 4
+     },
+     {
+      "food": "hamburguer",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-12": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "cenoura",
+      "qty": 2
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 8
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-03-13": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 8
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-03-14": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "castanha",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "hamburguer",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-15": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-16": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "laranja",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-17": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-18": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "mamao",
+      "qty": 1
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-19": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "bolo",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-03-20": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "acucar",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "uva",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-21": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-22": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-23": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "banana",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "atum",
+      "qty": 3
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-24": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-25": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-26": [
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 9
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "bolo",
+      "qty": 1
+     },
+     {
+      "food": "biscoito",
+      "qty": 8
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "hamburguer",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-03-27": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 3
+     },
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "castanha",
+      "qty": 4
+     },
+     {
+      "food": "banana",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "lentilha",
+      "qty": 4
+     },
+     {
+      "food": "atum",
+      "qty": 4
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-28": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 4
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "biscoito",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-29": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 5
+     },
+     {
+      "food": "banana",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "laranja",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-03-30": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 1
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 3
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "banana",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-01": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 4
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "atum",
+      "qty": 2
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "biscoito",
+      "qty": 6
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-04-02": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 2
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-04-03": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-04": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 3
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 3
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-05": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "castanha",
+      "qty": 5
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-06": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "mamao",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-07": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 8
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-04-08": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 5
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "banana",
+      "qty": 2
+     },
+     {
+      "food": "biscoito",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-09": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     },
+     {
+      "food": "castanha",
+      "qty": 3
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 7
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-10": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 3
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-11": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "banana",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-12": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "maca",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 1
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-04-13": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 1
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 3
+     },
+     {
+      "food": "lentilha",
+      "qty": 1
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     },
+     {
+      "food": "cenoura",
+      "qty": 2
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "bolo",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 2
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-14": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "banana",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 3
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "uva",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 5
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-15": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz_integral",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-04-16": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 3
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-04-17": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "sardinha",
+      "qty": 2
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-04-18": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 6
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 7
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "salmao",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-19": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "aveia",
+      "qty": 4
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "mel",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "sardinha",
+      "qty": 3
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "hamburguer",
+      "qty": 2
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     }
+    ]
+   }
+  ],
+  "2026-04-20": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 5
+     },
+     {
+      "food": "cafe",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "biscoito",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-21": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     },
+     {
+      "food": "acucar",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "atum",
+      "qty": 2
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-22": [
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "brocolis",
+      "qty": 1
+     },
+     {
+      "food": "alface",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "bolo",
+      "qty": 1,
+      "vague": true
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 4
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-23": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_frances",
+      "qty": 4
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "mamao",
+      "qty": 2
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "feijao",
+      "qty": 3
+     },
+     {
+      "food": "atum",
+      "qty": 2
+     },
+     {
+      "food": "beterraba",
+      "qty": 1
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 1
+     },
+     {
+      "food": "atum",
+      "qty": 3
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     }
+    ]
+   }
+  ],
+  "2026-04-25": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "arroz",
+      "qty": 4
+     },
+     {
+      "food": "feijao",
+      "qty": 2
+     },
+     {
+      "food": "frango",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 2
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "bolo",
+      "qty": 1
+     },
+     {
+      "food": "biscoito",
+      "qty": 7
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "batata",
+      "qty": 2
+     },
+     {
+      "food": "patinho",
+      "qty": 1
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     }
+    ]
+   }
+  ],
+  "2026-04-26": [
+   {
+    "slot": "breakfast",
+    "time": "07:30",
+    "items": [
+     {
+      "food": "pao_integral",
+      "qty": 3
+     },
+     {
+      "food": "ovo",
+      "qty": 1
+     },
+     {
+      "food": "suco_laranja",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "lunch",
+    "time": "12:30",
+    "items": [
+     {
+      "food": "mandioca",
+      "qty": 1
+     },
+     {
+      "food": "lentilha",
+      "qty": 2
+     },
+     {
+      "food": "ovo",
+      "qty": 2
+     },
+     {
+      "food": "tomate",
+      "qty": 1
+     },
+     {
+      "food": "couve",
+      "qty": 3
+     },
+     {
+      "food": "azeite",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "slot": "snack",
+    "time": "16:00",
+    "items": [
+     {
+      "food": "melancia",
+      "qty": 1
+     },
+     {
+      "food": "cafe",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "slot": "dinner",
+    "time": "19:30",
+    "items": [
+     {
+      "food": "cuscuz",
+      "qty": 3
+     },
+     {
+      "food": "atum",
+      "qty": 2
+     },
+     {
+      "food": "abobora",
+      "qty": 1
+     },
+     {
+      "food": "refrigerante",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ "events": [
+  {
+   "type": "corrected_entry",
+   "date": "2026-03-11",
+   "food": "arroz",
+   "meal": "lunch",
+   "wrong": 6,
+   "right": 3
+  },
+  {
+   "type": "new_allergy",
+   "date": "2026-03-19",
+   "value": "amendoim"
+  },
+  {
+   "type": "target_change",
+   "date": "2026-03-30",
+   "value": 1600
+  },
+  {
+   "type": "plateau",
+   "date": "2026-04-06",
+   "until": "2026-04-26"
+  }
+ ],
+ "records": [
+  {
+   "date": "2026-03-02",
+   "kind": "consult",
+   "events": []
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-02",
+   "kind": "weighin",
+   "weight_kg": 78.0,
+   "waist_cm": null
+  },
+  {
+   "date": "2026-03-03",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-04",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-05",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-07",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-08",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "weighin",
+   "weight_kg": 77.4,
+   "waist_cm": null
+  },
+  {
+   "date": "2026-03-10",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-11",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-12",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "corrected_entry",
+     "date": "2026-03-11",
+     "food": "arroz",
+     "meal": "lunch",
+     "wrong": 6,
+     "right": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-13",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-14",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-15",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-16",
+   "kind": "consult",
+   "events": []
+  },
+  {
+   "date": "2026-03-16",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-16",
+   "kind": "weighin",
+   "weight_kg": 77.0,
+   "waist_cm": 89.2
+  },
+  {
+   "date": "2026-03-17",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-19",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "new_allergy",
+     "date": "2026-03-19",
+     "value": "amendoim"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-19",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-20",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-21",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-22",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-23",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "filler"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-23",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-23",
+   "kind": "weighin",
+   "weight_kg": 76.7,
+   "waist_cm": 89.1
+  },
+  {
+   "date": "2026-03-24",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-25",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-26",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-27",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-28",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-29",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-30",
+   "kind": "consult",
+   "events": [
+    {
+     "type": "target_change",
+     "date": "2026-03-30",
+     "value": 1600
+    }
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-03-30",
+   "kind": "weighin",
+   "weight_kg": 75.9,
+   "waist_cm": null
+  },
+  {
+   "date": "2026-04-01",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-02",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-03",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-04",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-05",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-06",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-06",
+   "kind": "weighin",
+   "weight_kg": 75.6,
+   "waist_cm": 88.9
+  },
+  {
+   "date": "2026-04-07",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-08",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-09",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-10",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-11",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-12",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-13",
+   "kind": "consult",
+   "events": []
+  },
+  {
+   "date": "2026-04-13",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-13",
+   "kind": "weighin",
+   "weight_kg": 75.3,
+   "waist_cm": 88.9
+  },
+  {
+   "date": "2026-04-14",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-15",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "filler"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-15",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-16",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-17",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-18",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-19",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-20",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "plateau_complaint"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-20",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-20",
+   "kind": "weighin",
+   "weight_kg": 75.4,
+   "waist_cm": 88.9
+  },
+  {
+   "date": "2026-04-21",
+   "kind": "chat",
+   "events": [
+    {
+     "type": "filler"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-22",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-23",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-25",
+   "kind": "meals"
+  },
+  {
+   "date": "2026-04-26",
+   "kind": "meals"
+  }
+ ]
+}

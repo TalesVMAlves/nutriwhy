@@ -1,0 +1,598 @@
+id,grupo,descricao,kcal,proteina_g,lipidios_g,carboidrato_g,fibra_g,calcio_mg,ferro_mg,sodio_mg
+1,Cereais e derivados,"Arroz, integral, cozido",124.0,2.6,1.0,25.8,2.7,5.0,0.3,1.0
+2,Cereais e derivados,"Arroz, integral, cru",360.0,7.3,1.9,77.5,4.8,8.0,0.9,2.0
+3,Cereais e derivados,"Arroz, tipo 1, cozido",128.0,2.5,0.2,28.1,1.6,4.0,0.1,1.0
+4,Cereais e derivados,"Arroz, tipo 1, cru",358.0,7.2,0.3,78.8,1.6,4.0,0.7,1.0
+5,Cereais e derivados,"Arroz, tipo 2, cozido",130.0,2.6,0.4,28.2,1.1,3.0,0.1,2.0
+6,Cereais e derivados,"Arroz, tipo 2, cru",358.0,7.2,0.3,78.9,1.7,5.0,0.6,1.0
+7,Cereais e derivados,"Aveia, flocos, crua",394.0,13.9,8.5,66.6,9.1,48.0,4.4,5.0
+8,Cereais e derivados,"Biscoito, doce, maisena",443.0,8.1,12.0,75.2,2.1,54.0,1.8,352.0
+9,Cereais e derivados,"Biscoito, doce, recheado com chocolate",472.0,6.4,19.6,70.5,3.0,27.0,2.3,239.0
+10,Cereais e derivados,"Biscoito, doce, recheado com morango",471.0,5.7,19.6,71.0,1.5,36.0,1.5,230.0
+11,Cereais e derivados,"Biscoito, doce, wafer, recheado de chocolate",502.0,5.6,24.7,67.5,1.8,23.0,2.4,137.0
+12,Cereais e derivados,"Biscoito, doce, wafer, recheado de morango",513.0,4.5,26.4,67.4,0.8,14.0,1.1,120.0
+13,Cereais e derivados,"Biscoito, salgado, cream cracker",432.0,10.1,14.4,68.7,2.5,20.0,2.2,854.0
+14,Cereais e derivados,"Bolo, mistura para",419.0,6.2,6.1,84.7,1.7,59.0,1.2,463.0
+15,Cereais e derivados,"Bolo, pronto, aipim",324.0,4.4,12.7,47.9,0.7,85.0,0.5,111.0
+16,Cereais e derivados,"Bolo, pronto, chocolate",410.0,6.2,18.5,54.7,1.4,75.0,2.1,283.0
+17,Cereais e derivados,"Bolo, pronto, coco",333.0,5.7,11.3,52.3,1.1,57.0,0.8,190.0
+18,Cereais e derivados,"Bolo, pronto, milho",311.0,4.8,12.4,45.1,0.7,83.0,0.7,134.0
+19,Cereais e derivados,"Canjica, branca, crua",358.0,7.2,1.0,78.1,5.5,2.0,0.3,1.0
+20,Cereais e derivados,"Canjica, com leite integral",112.0,2.4,1.2,23.6,1.2,43.0,0.1,28.0
+21,Cereais e derivados,"Cereais, milho, flocos, com sal",370.0,7.3,1.6,80.8,5.3,2.0,0.5,272.0
+22,Cereais e derivados,"Cereais, milho, flocos, sem sal",363.0,6.9,1.2,80.4,1.8,2.0,1.7,31.0
+23,Cereais e derivados,"Cereais, mingau, milho, infantil",394.0,6.4,1.1,87.3,3.2,219.0,3.0,399.0
+24,Cereais e derivados,"Cereais, mistura para vitamina, trigo, cevada e aveia",381.0,8.9,2.1,81.6,5.0,584.0,12.6,1163.0
+25,Cereais e derivados,"Cereal matinal, milho",365.0,7.2,1.0,83.8,4.1,143.0,3.1,655.0
+26,Cereais e derivados,"Cereal matinal, milho, açúcar",377.0,4.7,0.7,88.8,2.1,56.0,3.9,405.0
+27,Cereais e derivados,"Creme de arroz, pó",386.0,7.0,1.2,83.9,1.1,7.0,0.6,1.0
+28,Cereais e derivados,"Creme de milho, pó",333.0,4.8,1.6,86.1,3.7,323.0,4.3,594.0
+29,Cereais e derivados,"Curau, milho verde",78.0,2.4,1.6,13.9,0.5,53.0,0.4,21.0
+30,Cereais e derivados,"Curau, milho verde, mistura para",402.0,2.2,13.4,79.8,2.5,31.0,0.9,223.0
+31,Cereais e derivados,"Farinha, de arroz, enriquecida",363.0,1.3,0.3,85.5,0.6,1.0,31.4,17.0
+32,Cereais e derivados,"Farinha, de centeio, integral",336.0,12.5,1.8,73.3,15.5,34.0,4.7,41.0
+33,Cereais e derivados,"Farinha, de milho, amarela",351.0,7.2,1.5,79.1,5.5,1.0,2.3,45.0
+34,Cereais e derivados,"Farinha, de rosca",371.0,11.4,1.5,75.8,4.8,35.0,6.7,333.0
+35,Cereais e derivados,"Farinha, de trigo",360.0,9.8,1.4,75.1,2.3,18.0,1.0,1.0
+36,Cereais e derivados,"Farinha, láctea, de cereais",415.0,11.9,5.8,77.8,1.9,196.0,8.7,125.0
+37,Cereais e derivados,"Lasanha, massa fresca, cozida",164.0,5.8,1.2,32.5,1.6,10.0,1.2,207.0
+38,Cereais e derivados,"Lasanha, massa fresca, crua",220.0,7.0,1.3,45.1,1.6,17.0,1.9,667.0
+39,Cereais e derivados,"Macarrão, instantâneo",436.0,8.8,17.2,62.4,5.6,18.0,0.8,1516.0
+40,Cereais e derivados,"Macarrão, trigo, cru",371.0,10.0,1.3,77.9,2.9,17.0,0.9,7.0
+41,Cereais e derivados,"Macarrão, trigo, cru, com ovos",371.0,10.3,2.0,76.6,2.3,19.0,0.9,15.0
+42,Cereais e derivados,"Milho, amido, cru",361.0,0.6,0.0,87.1,0.7,1.0,0.1,8.0
+43,Cereais e derivados,"Milho, fubá, cru",353.0,7.2,1.9,78.9,4.7,3.0,0.9,0.0
+44,Cereais e derivados,"Milho, verde, cru",138.0,6.6,0.6,28.6,3.9,2.0,0.4,1.0
+45,Cereais e derivados,"Milho, verde, enlatado, drenado",98.0,3.2,2.4,17.1,4.6,2.0,0.6,260.0
+46,Cereais e derivados,"Mingau tradicional, pó",373.0,0.6,0.4,89.3,0.9,522.0,42.0,15.0
+47,Cereais e derivados,"Pamonha, barra para cozimento, pré-cozida",171.0,2.6,4.8,30.7,2.4,4.0,0.4,132.0
+48,Cereais e derivados,"Pão, aveia, forma",343.0,12.4,5.7,59.6,6.0,109.0,4.7,606.0
+49,Cereais e derivados,"Pão, de soja",309.0,11.3,3.6,56.5,5.7,90.0,3.3,663.0
+50,Cereais e derivados,"Pão, glúten, forma",253.0,12.0,2.7,44.1,2.5,156.0,5.7,22.0
+51,Cereais e derivados,"Pão, milho, forma",292.0,8.3,3.1,56.4,4.3,78.0,3.0,507.0
+52,Cereais e derivados,"Pão, trigo, forma, integral",253.0,9.4,3.7,49.9,6.9,132.0,3.0,506.0
+53,Cereais e derivados,"Pão, trigo, francês",300.0,8.0,3.1,58.6,2.3,16.0,1.0,648.0
+54,Cereais e derivados,"Pão, trigo, sovado",311.0,8.4,2.8,61.5,2.4,52.0,2.3,431.0
+55,Cereais e derivados,"Pastel, de carne, cru",289.0,10.7,8.8,42.0,1.0,17.0,2.0,1309.0
+56,Cereais e derivados,"Pastel, de carne, frito",388.0,10.1,20.1,43.8,1.0,13.0,2.5,1040.0
+57,Cereais e derivados,"Pastel, de queijo, cru",308.0,9.9,9.6,45.9,1.1,155.0,1.0,985.0
+58,Cereais e derivados,"Pastel, de queijo, frito",422.0,8.7,22.7,48.1,0.9,126.0,1.3,821.0
+59,Cereais e derivados,"Pastel, massa, crua",310.0,6.9,5.5,57.4,1.4,13.0,1.1,1344.0
+60,Cereais e derivados,"Pastel, massa, frita",570.0,6.0,40.9,49.3,1.3,11.0,1.4,1175.0
+61,Cereais e derivados,"Pipoca, com óleo de soja, sem sal",448.0,9.9,15.9,70.3,14.3,3.0,1.2,4.0
+62,Cereais e derivados,"Polenta, pré-cozida",103.0,2.3,0.3,23.3,2.4,1.0,0.0,442.0
+63,Cereais e derivados,"Torrada, pão francês",377.0,10.5,3.3,74.6,3.4,19.0,1.2,829.0
+64,"Verduras, hortaliças e derivados","Abóbora, cabotian, cozida",48.0,1.4,0.7,10.8,2.5,8.0,0.3,1.0
+65,"Verduras, hortaliças e derivados","Abóbora, cabotian, crua",39.0,1.7,0.5,8.4,2.2,18.0,0.4,0.0
+66,"Verduras, hortaliças e derivados","Abóbora, menina brasileira, crua",14.0,0.6,0.0,3.3,1.2,9.0,0.2,0.0
+67,"Verduras, hortaliças e derivados","Abóbora, moranga, crua",12.0,1.0,0.1,2.7,1.7,3.0,0.0,0.0
+68,"Verduras, hortaliças e derivados","Abóbora, moranga, refogada",29.0,0.4,0.8,6.0,1.5,19.0,0.1,3.0
+69,"Verduras, hortaliças e derivados","Abobora, pescoço, crua",24.0,0.7,0.1,6.1,2.3,9.0,0.3,1.0
+70,"Verduras, hortaliças e derivados","Abobrinha, italiana, cozida",15.0,1.1,0.2,3.0,1.6,17.0,0.2,1.0
+71,"Verduras, hortaliças e derivados","Abobrinha, italiana, crua",19.0,1.1,0.1,4.3,1.4,15.0,0.2,0.0
+72,"Verduras, hortaliças e derivados","Abobrinha, italiana, refogada",24.0,1.1,0.8,4.2,1.4,21.0,0.4,2.0
+73,"Verduras, hortaliças e derivados","Abobrinha, paulista, crua",31.0,0.6,0.1,7.9,2.6,19.0,0.2,1.0
+74,"Verduras, hortaliças e derivados","Acelga, crua",21.0,1.4,0.1,4.6,1.1,43.0,0.3,1.0
+75,"Verduras, hortaliças e derivados","Agrião, cru",17.0,2.7,0.2,2.3,2.1,133.0,3.1,7.0
+76,"Verduras, hortaliças e derivados","Aipo, cru",19.0,0.8,0.1,4.3,1.0,65.0,0.7,10.0
+77,"Verduras, hortaliças e derivados","Alface, americana, crua",9.0,0.6,0.1,1.7,1.0,14.0,0.3,7.0
+78,"Verduras, hortaliças e derivados","Alface, crespa, crua",11.0,1.3,0.2,1.7,1.8,38.0,0.4,3.0
+79,"Verduras, hortaliças e derivados","Alface, lisa, crua",14.0,1.7,0.1,2.4,2.3,28.0,0.6,4.0
+80,"Verduras, hortaliças e derivados","Alface, roxa, crua",13.0,0.9,0.2,2.5,2.0,34.0,2.5,7.0
+81,"Verduras, hortaliças e derivados","Alfavaca, crua",29.0,2.7,0.5,5.2,4.1,258.0,1.3,5.0
+82,"Verduras, hortaliças e derivados","Alho, cru",113.0,7.0,0.2,23.9,4.3,14.0,0.8,5.0
+83,"Verduras, hortaliças e derivados","Alho-poró, cru",32.0,1.4,0.1,6.9,2.5,34.0,0.6,2.0
+84,"Verduras, hortaliças e derivados","Almeirão, cru",18.0,1.8,0.2,3.3,2.6,19.0,0.7,2.0
+85,"Verduras, hortaliças e derivados","Almeirão, refogado",65.0,1.7,4.8,5.7,3.4,63.0,1.6,15.0
+86,"Verduras, hortaliças e derivados","Batata, baroa, cozida",80.0,0.9,0.2,18.9,1.8,12.0,0.4,2.0
+87,"Verduras, hortaliças e derivados","Batata, baroa, crua",101.0,1.0,0.2,24.0,2.1,17.0,0.3,0.0
+88,"Verduras, hortaliças e derivados","Batata, doce, cozida",77.0,0.6,0.1,18.4,2.2,17.0,0.2,3.0
+89,"Verduras, hortaliças e derivados","Batata, doce, crua",118.0,1.3,0.1,28.2,2.6,21.0,0.4,9.0
+90,"Verduras, hortaliças e derivados","Batata, frita, tipo chips, industrializada",543.0,5.6,36.6,51.2,2.5,12.0,0.7,607.0
+91,"Verduras, hortaliças e derivados","Batata, inglesa, cozida",52.0,1.2,0.0,11.9,1.3,4.0,0.2,2.0
+92,"Verduras, hortaliças e derivados","Batata, inglesa, crua",64.0,1.8,0.0,14.7,1.2,4.0,0.4,0.0
+93,"Verduras, hortaliças e derivados","Batata, inglesa, frita",267.0,5.0,13.1,35.6,8.1,6.0,0.4,2.0
+94,"Verduras, hortaliças e derivados","Batata, inglesa, sauté",68.0,1.3,0.9,14.1,1.4,4.0,0.3,8.0
+95,"Verduras, hortaliças e derivados","Berinjela, cozida",19.0,0.7,0.1,4.5,2.5,11.0,0.2,1.0
+96,"Verduras, hortaliças e derivados","Berinjela, crua",20.0,1.2,0.1,4.4,2.9,9.0,0.2,0.0
+97,"Verduras, hortaliças e derivados","Beterraba, cozida",32.0,1.3,0.1,7.2,1.9,15.0,0.2,23.0
+98,"Verduras, hortaliças e derivados","Beterraba, crua",49.0,1.9,0.1,11.1,3.4,18.0,0.3,10.0
+99,"Verduras, hortaliças e derivados","Biscoito, polvilho doce",438.0,1.3,12.2,80.5,1.2,30.0,1.8,98.0
+100,"Verduras, hortaliças e derivados","Brócolis, cozido",25.0,2.1,0.5,4.4,3.4,51.0,0.5,2.0
+101,"Verduras, hortaliças e derivados","Brócolis, cru",25.0,3.6,0.3,4.0,2.9,86.0,0.6,3.0
+102,"Verduras, hortaliças e derivados","Cará, cozido",78.0,1.5,0.1,18.9,2.6,5.0,0.3,1.0
+103,"Verduras, hortaliças e derivados","Cará, cru",96.0,2.3,0.1,23.0,7.3,4.0,0.2,0.0
+104,"Verduras, hortaliças e derivados","Caruru, cru",34.0,3.2,0.6,6.0,4.5,455.0,4.5,14.0
+105,"Verduras, hortaliças e derivados","Catalonha, crua",24.0,1.9,0.3,4.8,2.0,57.0,3.1,9.0
+106,"Verduras, hortaliças e derivados","Catalonha, refogada",63.0,2.0,4.8,4.8,3.7,63.0,1.2,25.0
+107,"Verduras, hortaliças e derivados","Cebola, crua",39.0,1.7,0.1,8.9,2.2,14.0,0.2,1.0
+108,"Verduras, hortaliças e derivados","Cebolinha, crua",20.0,1.9,0.4,3.4,3.6,80.0,0.6,2.0
+109,"Verduras, hortaliças e derivados","Cenoura, cozida",30.0,0.8,0.2,6.7,2.6,26.0,0.1,8.0
+110,"Verduras, hortaliças e derivados","Cenoura, crua",34.0,1.3,0.2,7.7,3.2,23.0,0.2,3.0
+111,"Verduras, hortaliças e derivados","Chicória, crua",14.0,1.1,0.1,2.9,2.2,45.0,0.5,14.0
+112,"Verduras, hortaliças e derivados","Chuchu, cozido",19.0,0.4,0.0,4.8,1.0,8.0,0.1,2.0
+113,"Verduras, hortaliças e derivados","Chuchu, cru",17.0,0.7,0.1,4.1,1.3,12.0,0.2,0.0
+114,"Verduras, hortaliças e derivados","Coentro, folhas desidratadas",309.0,20.9,10.4,48.0,37.3,784.0,81.4,18.0
+115,"Verduras, hortaliças e derivados","Couve, manteiga, crua",27.0,2.9,0.5,4.3,3.1,131.0,0.5,6.0
+116,"Verduras, hortaliças e derivados","Couve, manteiga, refogada",90.0,1.7,6.6,8.7,5.7,177.0,0.5,11.0
+117,"Verduras, hortaliças e derivados","Couve-flor, crua",23.0,1.9,0.2,4.5,2.4,18.0,0.5,3.0
+118,"Verduras, hortaliças e derivados","Couve-flor, cozida",19.0,1.2,0.3,3.9,2.1,16.0,0.1,2.0
+119,"Verduras, hortaliças e derivados","Espinafre, Nova Zelândia, cru",16.0,2.0,0.2,2.6,2.1,98.0,0.4,17.0
+120,"Verduras, hortaliças e derivados","Espinafre, Nova Zelândia, refogado",67.0,2.7,5.4,4.2,2.5,112.0,0.6,47.0
+121,"Verduras, hortaliças e derivados","Farinha, de mandioca, crua",361.0,1.6,0.3,87.9,6.4,65.0,1.1,1.0
+122,"Verduras, hortaliças e derivados","Farinha, de mandioca, torrada",365.0,1.2,0.3,89.2,6.5,76.0,1.2,10.0
+123,"Verduras, hortaliças e derivados","Farinha, de puba",360.0,1.6,0.5,87.3,4.2,41.0,1.4,4.0
+124,"Verduras, hortaliças e derivados","Fécula, de mandioca",331.0,0.5,0.3,81.1,0.6,12.0,0.1,2.0
+125,"Verduras, hortaliças e derivados","Feijão, broto, cru",39.0,4.2,0.1,7.8,2.0,14.0,0.8,2.0
+126,"Verduras, hortaliças e derivados","Inhame, cru",97.0,2.1,0.2,23.2,1.7,12.0,0.4,0.0
+127,"Verduras, hortaliças e derivados","Jiló, cru",27.0,1.4,0.2,6.2,4.8,20.0,0.3,0.0
+128,"Verduras, hortaliças e derivados","Jurubeba, crua",126.0,4.4,3.9,23.1,23.9,151.0,0.9,1.0
+129,"Verduras, hortaliças e derivados","Mandioca, cozida",125.0,0.6,0.3,30.1,1.6,19.0,0.1,1.0
+130,"Verduras, hortaliças e derivados","Mandioca, crua",151.0,1.1,0.3,36.2,1.9,15.0,0.3,2.0
+131,"Verduras, hortaliças e derivados","Mandioca, farofa, temperada",406.0,2.1,9.1,80.3,7.8,66.0,1.4,575.0
+132,"Verduras, hortaliças e derivados","Mandioca, frita",300.0,1.4,11.2,50.3,1.9,23.0,0.3,9.0
+133,"Verduras, hortaliças e derivados","Manjericão, cru",21.0,2.0,0.4,3.6,3.3,211.0,1.0,4.0
+134,"Verduras, hortaliças e derivados","Maxixe, cru",14.0,1.4,0.1,2.7,2.2,21.0,0.4,11.0
+135,"Verduras, hortaliças e derivados","Mostarda, folha, crua",18.0,2.1,0.2,3.2,1.9,68.0,1.1,3.0
+136,"Verduras, hortaliças e derivados","Nhoque, batata, cozido",181.0,5.9,1.9,36.8,1.8,11.0,1.6,7.0
+137,"Verduras, hortaliças e derivados","Nabo, cru",18.0,1.2,0.1,4.1,2.6,42.0,0.2,2.0
+138,"Verduras, hortaliças e derivados","Palmito, juçara, em conserva",23.0,1.8,0.4,4.3,3.2,58.0,0.3,514.0
+139,"Verduras, hortaliças e derivados","Palmito, pupunha, em conserva",29.0,2.5,0.5,5.5,2.6,32.0,0.2,563.0
+140,"Verduras, hortaliças e derivados","Pão, de queijo, assado",363.0,5.1,24.6,34.2,0.6,102.0,0.3,773.0
+141,"Verduras, hortaliças e derivados","Pão, de queijo, cru",295.0,3.6,14.0,38.5,1.0,88.0,0.3,405.0
+142,"Verduras, hortaliças e derivados","Pepino, cru",10.0,0.9,0.0,2.0,1.1,10.0,0.1,0.0
+143,"Verduras, hortaliças e derivados","Pimentão, amarelo, cru",28.0,1.2,0.4,6.0,1.9,10.0,0.4,0.0
+144,"Verduras, hortaliças e derivados","Pimentão, verde, cru",21.0,1.1,0.2,4.9,2.6,9.0,0.4,0.0
+145,"Verduras, hortaliças e derivados","Pimentão, vermelho, cru",23.0,1.0,0.1,5.5,1.6,6.0,0.3,0.0
+146,"Verduras, hortaliças e derivados","Polvilho, doce",351.0,0.4,0.0,86.8,0.2,27.0,0.5,2.0
+147,"Verduras, hortaliças e derivados","Quiabo, cru",30.0,1.9,0.3,6.4,4.6,112.0,0.4,1.0
+148,"Verduras, hortaliças e derivados","Rabanete, cru",14.0,1.4,0.1,2.7,2.2,21.0,0.4,11.0
+149,"Verduras, hortaliças e derivados","Repolho, branco, cru",17.0,0.9,0.1,3.9,1.9,35.0,0.2,4.0
+150,"Verduras, hortaliças e derivados","Repolho, roxo, cru",31.0,1.9,0.1,7.2,2.0,44.0,0.5,2.0
+151,"Verduras, hortaliças e derivados","Repolho, roxo, refogado",42.0,1.8,1.2,7.6,1.8,43.0,0.5,3.0
+152,"Verduras, hortaliças e derivados","Rúcula, crua",13.0,1.8,0.1,2.2,1.7,117.0,0.9,9.0
+153,"Verduras, hortaliças e derivados","Salsa, crua",33.0,3.3,0.6,5.7,1.9,179.0,3.2,2.0
+154,"Verduras, hortaliças e derivados","Seleta de legumes, enlatada",57.0,3.4,0.4,12.7,3.1,16.0,1.1,398.0
+155,"Verduras, hortaliças e derivados","Serralha, crua",30.0,2.7,0.7,4.9,3.5,126.0,1.3,19.0
+156,"Verduras, hortaliças e derivados","Taioba, crua",34.0,2.9,0.9,5.4,4.5,141.0,1.9,1.0
+157,"Verduras, hortaliças e derivados","Tomate, com semente, cru",15.0,1.1,0.2,3.1,1.2,7.0,0.2,1.0
+158,"Verduras, hortaliças e derivados","Tomate, extrato",61.0,2.4,0.2,15.0,2.8,29.0,2.1,498.0
+159,"Verduras, hortaliças e derivados","Tomate, molho industrializado",38.0,1.4,0.9,7.7,3.1,12.0,1.6,418.0
+160,"Verduras, hortaliças e derivados","Tomate, purê",28.0,1.4,0.0,6.9,1.0,13.0,104.0,308.0
+161,"Verduras, hortaliças e derivados","Tomate, salada",21.0,0.8,0.0,5.1,2.3,7.0,0.3,5.0
+162,"Verduras, hortaliças e derivados","Vagem, crua",25.0,1.8,0.2,5.3,2.4,41.0,0.4,0.0
+163,Frutas e derivados,"Abacate, cru",96.0,1.2,8.4,6.0,6.3,8.0,0.2,0.0
+164,Frutas e derivados,"Abacaxi, cru",48.0,0.9,0.1,12.3,1.0,22.0,0.3,0.0
+165,Frutas e derivados,"Abacaxi, polpa, congelada",31.0,0.5,0.1,7.8,0.3,14.0,0.4,1.0
+166,Frutas e derivados,"Abiu, cru",62.0,0.8,0.7,14.9,1.7,6.0,0.2,0.0
+167,Frutas e derivados,"Açaí, polpa, com xarope de guaraná e glucose",110.0,0.7,3.7,21.5,1.7,22.0,0.3,15.0
+168,Frutas e derivados,"Açaí, polpa, congelada",58.0,0.8,3.9,6.2,2.6,35.0,0.4,5.0
+169,Frutas e derivados,"Acerola, crua",33.0,0.9,0.2,8.0,1.5,13.0,0.2,0.0
+170,Frutas e derivados,"Acerola, polpa, congelada",22.0,0.6,0.0,5.5,0.7,8.0,0.2,1.0
+171,Frutas e derivados,"Ameixa, calda, enlatada",183.0,0.4,0.0,46.9,0.5,13.0,2.2,3.0
+172,Frutas e derivados,"Ameixa, crua",53.0,0.8,0.0,13.9,2.4,6.0,0.1,0.0
+173,Frutas e derivados,"Ameixa, em calda, enlatada, drenada",177.0,1.0,0.3,47.7,4.5,39.0,2.7,3.0
+174,Frutas e derivados,"Atemóia, crua",97.0,1.0,0.3,25.3,2.1,23.0,0.2,1.0
+175,Frutas e derivados,"Banana, da terra, crua",128.0,1.4,0.2,33.7,1.5,4.0,0.3,0.0
+176,Frutas e derivados,"Banana, doce em barra",280.0,2.2,0.1,75.7,3.8,12.0,0.6,10.0
+177,Frutas e derivados,"Banana, figo, crua",105.0,1.1,0.1,27.8,2.8,6.0,0.2,0.0
+178,Frutas e derivados,"Banana, maçã, crua",87.0,1.8,0.1,22.3,2.6,3.0,0.2,0.0
+179,Frutas e derivados,"Banana, nanica, crua",92.0,1.4,0.1,23.8,1.9,3.0,0.3,0.0
+180,Frutas e derivados,"Banana, ouro, crua",112.0,1.5,0.2,29.3,2.0,3.0,0.3,0.0
+181,Frutas e derivados,"Banana, pacova, crua",78.0,1.2,0.1,20.3,2.0,5.0,0.4,1.0
+182,Frutas e derivados,"Banana, prata, crua",98.0,1.3,0.1,26.0,2.0,8.0,0.4,0.0
+183,Frutas e derivados,"Cacau, cru",74.0,1.0,0.1,19.4,2.2,12.0,0.3,1.0
+184,Frutas e derivados,"Cajá-Manga, cru",46.0,1.3,0.0,11.4,2.6,13.0,0.2,1.0
+185,Frutas e derivados,"Cajá, polpa, congelada",26.0,0.6,0.2,6.4,1.4,9.0,0.3,7.0
+186,Frutas e derivados,"Caju, cru",43.0,1.0,0.3,10.3,1.7,1.0,0.2,3.0
+187,Frutas e derivados,"Caju, polpa, congelada",37.0,0.5,0.2,9.4,0.8,1.0,0.1,4.0
+188,Frutas e derivados,"Caju, suco concentrado, envasado",45.0,0.4,0.2,10.7,0.6,1.0,0.1,45.0
+189,Frutas e derivados,"Caqui, chocolate, cru",71.0,0.4,0.1,19.3,6.5,18.0,0.1,2.0
+190,Frutas e derivados,"Carambola, crua",46.0,0.9,0.2,11.5,2.0,5.0,0.2,4.0
+191,Frutas e derivados,"Ciriguela, crua",76.0,1.4,0.4,18.9,3.9,27.0,0.4,2.0
+192,Frutas e derivados,"Cupuaçu, cru",49.0,1.2,1.0,10.4,3.1,13.0,0.5,3.0
+193,Frutas e derivados,"Cupuaçu, polpa, congelada",49.0,0.8,0.6,11.4,1.6,5.0,0.3,1.0
+194,Frutas e derivados,"Figo, cru",41.0,1.0,0.2,10.2,1.8,27.0,0.2,0.0
+195,Frutas e derivados,"Figo, enlatado, em calda",184.0,0.6,0.2,50.3,2.0,33.0,0.5,7.0
+196,Frutas e derivados,"Fruta-pão, crua",67.0,1.1,0.2,17.2,5.5,34.0,0.2,1.0
+197,Frutas e derivados,"Goiaba, branca, com casca, crua",52.0,0.9,0.5,12.4,6.3,5.0,0.2,0.0
+198,Frutas e derivados,"Goiaba, doce em pasta",269.0,0.6,0.0,74.1,3.7,10.0,0.4,4.0
+199,Frutas e derivados,"Goiaba, doce, cascão",286.0,0.4,0.1,78.7,4.4,15.0,0.4,11.0
+200,Frutas e derivados,"Goiaba, vermelha, com casca, crua",54.0,1.1,0.4,13.0,6.2,4.0,0.2,0.0
+201,Frutas e derivados,"Graviola, crua",62.0,0.8,0.2,15.8,1.9,40.0,0.2,4.0
+202,Frutas e derivados,"Graviola, polpa, congelada",38.0,0.6,0.1,9.8,1.2,6.0,0.1,3.0
+203,Frutas e derivados,"Jabuticaba, crua",58.0,0.6,0.1,15.3,2.3,8.0,0.1,0.0
+204,Frutas e derivados,"Jaca, crua",88.0,1.4,0.3,22.5,2.4,11.0,0.4,2.0
+205,Frutas e derivados,"Jambo, cru",27.0,0.9,0.1,6.5,5.1,14.0,0.1,22.0
+206,Frutas e derivados,"Jamelão, cru",41.0,0.5,0.1,10.6,1.8,3.0,0.0,1.0
+207,Frutas e derivados,"Kiwi, cru",51.0,1.3,0.6,11.5,2.7,24.0,0.3,0.0
+208,Frutas e derivados,"Laranja, baía, crua",45.0,1.0,0.1,11.5,1.1,35.0,0.1,0.0
+209,Frutas e derivados,"Laranja, baía, suco",37.0,0.7,0.0,8.7,0.0,6.0,0.1,0.0
+210,Frutas e derivados,"Laranja, da terra, crua",51.0,1.1,0.2,12.9,4.0,51.0,0.1,1.0
+211,Frutas e derivados,"Laranja, da terra, suco",41.0,0.7,0.1,9.6,1.0,13.0,0.1,0.0
+212,Frutas e derivados,"Laranja, lima, crua",46.0,1.1,0.1,11.5,1.8,31.0,0.1,1.0
+213,Frutas e derivados,"Laranja, lima, suco",39.0,0.7,0.1,9.2,0.4,8.0,0.0,0.0
+214,Frutas e derivados,"Laranja, pêra, crua",37.0,1.0,0.1,8.9,0.8,22.0,0.1,0.0
+215,Frutas e derivados,"Laranja, pêra, suco",33.0,0.7,0.1,7.6,0.0,7.0,0.0,0.0
+216,Frutas e derivados,"Laranja, valência, crua",46.0,0.8,0.2,11.7,1.7,34.0,0.1,1.0
+217,Frutas e derivados,"Laranja, valência, suco",36.0,0.5,0.1,8.6,0.4,9.0,0.0,0.0
+218,Frutas e derivados,"Limão, cravo, suco",14.0,0.3,0.0,5.2,0.0,10.0,0.1,0.0
+219,Frutas e derivados,"Limão, galego, suco",22.0,0.6,0.1,7.3,0.0,5.0,0.1,0.0
+220,Frutas e derivados,"Limão, tahiti, cru",32.0,0.9,0.1,11.1,1.2,51.0,0.2,1.0
+221,Frutas e derivados,"Maçã, Argentina, com casca, crua",63.0,0.2,0.2,16.6,2.0,3.0,0.1,1.0
+222,Frutas e derivados,"Maçã, Fuji, com casca, crua",56.0,0.3,0.0,15.2,1.3,2.0,0.1,0.0
+223,Frutas e derivados,"Macaúba, crua",404.0,2.1,40.7,13.9,13.4,67.0,0.8,1.0
+224,Frutas e derivados,"Mamão, doce em calda, drenado",196.0,0.2,0.1,54.0,1.3,20.0,0.1,3.0
+225,Frutas e derivados,"Mamão, Formosa, cru",45.0,0.8,0.1,11.6,1.8,25.0,0.2,3.0
+226,Frutas e derivados,"Mamão, Papaia, cru",40.0,0.5,0.1,10.4,1.0,22.0,0.2,2.0
+227,Frutas e derivados,"Mamão verde, doce em calda, drenado",209.0,0.3,0.1,57.6,1.2,12.0,0.2,5.0
+228,Frutas e derivados,"Manga, Haden, crua",64.0,0.4,0.3,16.7,1.6,12.0,0.1,1.0
+229,Frutas e derivados,"Manga, Palmer, crua",72.0,0.4,0.2,19.4,1.6,12.0,0.1,2.0
+230,Frutas e derivados,"Manga, polpa, congelada",48.0,0.4,0.2,12.5,1.1,7.0,0.1,7.0
+231,Frutas e derivados,"Manga, Tommy Atkins, crua",51.0,0.9,0.2,12.8,2.1,8.0,0.1,0.0
+232,Frutas e derivados,"Maracujá, cru",68.0,2.0,2.1,12.3,1.1,5.0,0.6,2.0
+233,Frutas e derivados,"Maracujá, polpa, congelada",39.0,0.8,0.2,9.6,0.5,5.0,0.3,8.0
+234,Frutas e derivados,"Maracujá, suco concentrado, envasado",42.0,0.8,0.2,9.6,0.4,4.0,0.3,22.0
+235,Frutas e derivados,"Melancia, crua",33.0,0.9,0.0,8.1,0.1,8.0,0.2,0.0
+236,Frutas e derivados,"Melão, cru",29.0,0.7,0.0,7.5,0.3,3.0,0.2,11.0
+237,Frutas e derivados,"Mexerica, Murcote, crua",58.0,0.9,0.1,14.9,3.1,33.0,0.1,1.0
+238,Frutas e derivados,"Mexerica, Rio, crua",37.0,0.7,0.1,9.3,2.7,17.0,0.1,2.0
+239,Frutas e derivados,"Morango, cru",30.0,0.9,0.3,6.8,1.7,11.0,0.3,0.0
+240,Frutas e derivados,"Nêspera, crua",43.0,0.3,0.0,11.5,3.0,20.0,0.1,0.0
+241,Frutas e derivados,"Pequi, cru",205.0,2.3,18.0,13.0,19.0,32.0,0.3,0.0
+242,Frutas e derivados,"Pêra, Park, crua",61.0,0.2,0.2,16.1,3.0,9.0,0.3,1.0
+243,Frutas e derivados,"Pêra, Williams, crua",53.0,0.6,0.1,14.0,3.0,8.0,0.1,0.0
+244,Frutas e derivados,"Pêssego, Aurora, cru",36.0,0.8,0.0,9.3,1.4,3.0,0.2,0.0
+245,Frutas e derivados,"Pêssego, enlatado, em calda",63.0,0.7,0.0,16.9,1.0,4.0,0.6,3.0
+246,Frutas e derivados,"Pinha, crua",88.0,1.5,0.3,22.4,3.4,21.0,0.2,1.0
+247,Frutas e derivados,"Pitanga, crua",41.0,0.9,0.2,10.2,3.2,18.0,0.4,2.0
+248,Frutas e derivados,"Pitanga, polpa, congelada",19.0,0.3,0.1,4.8,0.7,8.0,0.4,5.0
+249,Frutas e derivados,"Romã, crua",56.0,0.4,0.0,15.1,0.4,5.0,0.3,1.0
+250,Frutas e derivados,"Tamarindo, cru",276.0,3.2,0.5,72.5,6.4,37.0,0.6,0.0
+251,Frutas e derivados,"Tangerina, Poncã, crua",38.0,0.8,0.1,9.6,0.9,13.0,0.1,0.0
+252,Frutas e derivados,"Tangerina, Poncã, suco",36.0,0.5,0.0,8.8,0.0,4.0,0.0,0.0
+253,Frutas e derivados,"Tucumã, cru",262.0,2.1,19.1,26.5,12.7,46.0,0.6,4.0
+254,Frutas e derivados,"Umbu, cru",37.0,0.8,0.0,9.4,2.0,12.0,0.1,0.0
+255,Frutas e derivados,"Umbu, polpa, congelada",34.0,0.5,0.1,8.8,1.3,11.0,0.2,6.0
+256,Frutas e derivados,"Uva, Itália, crua",53.0,0.7,0.2,13.6,0.9,7.0,0.1,0.0
+257,Frutas e derivados,"Uva, Rubi, crua",49.0,0.6,0.2,12.7,0.9,8.0,0.2,8.0
+258,Frutas e derivados,"Uva, suco concentrado, envasado",58.0,0.0,0.0,14.7,0.2,9.0,0.1,10.0
+259,Gorduras e óleos,"Azeite, de dendê",884.0,,100.0,,,,,
+260,Gorduras e óleos,"Azeite, de oliva, extra virgem",884.0,,100.0,,,,,
+261,Gorduras e óleos,"Manteiga, com sal",726.0,0.4,82.4,0.1,,9.0,0.2,579.0
+262,Gorduras e óleos,"Manteiga, sem sal",758.0,0.4,86.0,0.0,,4.0,0.0,4.0
+263,Gorduras e óleos,"Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",596.0,0.0,67.4,0.0,,6.0,0.1,894.0
+264,Gorduras e óleos,"Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",723.0,0.0,81.7,0.0,,3.0,0.1,78.0
+265,Gorduras e óleos,"Margarina, com óleo interesterificado, com sal (65%de lipídeos)",594.0,0.0,67.2,0.0,,5.0,0.0,561.0
+266,Gorduras e óleos,"Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",593.0,0.0,67.1,0.0,,5.0,0.1,33.0
+267,Gorduras e óleos,"Óleo, de babaçu",884.0,,100.0,,,,,
+268,Gorduras e óleos,"Óleo, de canola",884.0,,100.0,,,,,
+269,Gorduras e óleos,"Óleo, de girassol",884.0,,100.0,,,,,
+270,Gorduras e óleos,"Óleo, de milho",884.0,,100.0,,,,,
+271,Gorduras e óleos,"Óleo, de pequi",884.0,,100.0,,,,,
+272,Gorduras e óleos,"Óleo, de soja",884.0,,100.0,,,,,
+273,Pescados e frutos do mar,"Abadejo, filé, congelado, assado",112.0,23.5,1.2,0.0,,23.0,0.5,334.0
+274,Pescados e frutos do mar,"Abadejo, filé, congelado,cozido",91.0,19.3,0.9,0.0,,17.0,0.3,189.0
+275,Pescados e frutos do mar,"Abadejo, filé, congelado, cru",59.0,13.1,0.4,0.0,,10.0,0.1,79.0
+276,Pescados e frutos do mar,"Abadejo, filé, congelado, grelhado",130.0,27.6,1.3,0.0,,20.0,0.3,305.0
+277,Pescados e frutos do mar,"Atum, conserva em óleo",166.0,26.2,6.0,0.0,,7.0,1.2,362.0
+278,Pescados e frutos do mar,"Atum, fresco, cru",118.0,25.7,0.9,0.0,,7.0,1.3,30.0
+279,Pescados e frutos do mar,"Bacalhau, salgado, cru",136.0,29.0,1.3,0.0,,157.0,0.9,13585.0
+280,Pescados e frutos do mar,"Bacalhau, salgado, refogado",140.0,24.0,3.6,1.2,,59.0,0.2,1256.0
+281,Pescados e frutos do mar,"Cação, posta, com farinha de trigo, frita",208.0,25.0,10.0,3.1,0.5,30.0,1.0,160.0
+282,Pescados e frutos do mar,"Cação, posta, cozida",116.0,25.6,0.7,0.0,,10.0,0.3,115.0
+283,Pescados e frutos do mar,"Cação, posta, crua",83.0,17.9,0.8,0.0,,9.0,0.2,176.0
+284,Pescados e frutos do mar,"Camarão, Rio Grande, grande, cozido",90.0,19.0,1.0,0.0,,90.0,1.3,367.0
+285,Pescados e frutos do mar,"Camarão, Rio Grande, grande, cru",47.0,10.0,0.5,0.0,,51.0,0.7,201.0
+286,Pescados e frutos do mar,"Camarão, Sete Barbas, sem cabeça, com casca, frito",231.0,18.4,15.6,2.9,,960.0,2.4,99.0
+287,Pescados e frutos do mar,"Caranguejo, cozido",83.0,18.5,0.4,0.0,,357.0,2.9,360.0
+288,Pescados e frutos do mar,"Corimba, cru",128.0,17.4,6.0,0.0,,40.0,0.5,47.0
+289,Pescados e frutos do mar,"Corimbatá, assado",261.0,19.9,19.6,0.0,,22.0,1.0,40.0
+290,Pescados e frutos do mar,"Corimbatá, cozido",239.0,20.1,16.9,0.0,,65.0,0.6,37.0
+291,Pescados e frutos do mar,"Corvina de água doce, crua",101.0,18.9,2.2,0.0,,39.0,0.3,45.0
+292,Pescados e frutos do mar,"Corvina do mar, crua",94.0,18.6,1.6,0.0,,,0.4,68.0
+293,Pescados e frutos do mar,"Corvina grande, assada",147.0,26.8,3.6,0.0,,60.0,0.5,85.0
+294,Pescados e frutos do mar,"Corvina grande, cozida",100.0,23.4,2.6,0.0,,69.0,0.6,68.0
+295,Pescados e frutos do mar,"Dourada de água doce, fresca",131.0,18.8,5.6,0.0,,12.0,0.2,40.0
+296,Pescados e frutos do mar,"Lambari, congelado, cru",131.0,16.8,6.5,0.0,,1181.0,0.9,48.0
+297,Pescados e frutos do mar,"Lambari, congelado, frito",327.0,28.4,22.8,0.0,,1881.0,0.8,65.0
+298,Pescados e frutos do mar,"Lambari, fresco, cru",152.0,15.7,9.4,0.0,,590.0,0.6,41.0
+299,Pescados e frutos do mar,"Manjuba, com farinha de trigo, frita",344.0,23.5,22.6,10.2,0.4,763.0,3.0,37.0
+300,Pescados e frutos do mar,"Manjuba, frita",349.0,30.1,24.5,0.0,,575.0,0.9,41.0
+301,Pescados e frutos do mar,"Merluza, filé, assado",122.0,26.6,0.9,0.0,,36.0,0.4,120.0
+302,Pescados e frutos do mar,"Merluza, filé, cru",89.0,16.6,2.0,0.0,,20.0,0.2,80.0
+303,Pescados e frutos do mar,"Merluza, filé, frito",192.0,26.9,8.5,0.0,,36.0,0.4,90.0
+304,Pescados e frutos do mar,"Pescada, branca, crua",111.0,16.3,4.6,0.0,,16.0,0.2,76.0
+305,Pescados e frutos do mar,"Pescada, branca, frita",223.0,27.4,11.8,0.0,,378.0,0.5,107.0
+306,Pescados e frutos do mar,"Pescada, filé, com farinha de trigo, frito",283.0,21.4,19.1,5.0,0.0,26.0,0.9,91.0
+307,Pescados e frutos do mar,"Pescada, filé, cru",107.0,16.7,4.0,0.0,,14.0,0.2,77.0
+308,Pescados e frutos do mar,"Pescada, filé, frito",154.0,28.6,3.6,0.0,,10.0,0.3,115.0
+309,Pescados e frutos do mar,"Pescada, filé, molho escabeche",142.0,11.8,8.0,5.0,0.8,20.0,1.5,51.0
+310,Pescados e frutos do mar,"Pescadinha, crua",76.0,15.5,1.1,0.0,,332.0,0.5,120.0
+311,Pescados e frutos do mar,"Pintado, assado",192.0,36.5,4.0,0.0,,114.0,0.8,81.0
+312,Pescados e frutos do mar,"Pintado, cru",91.0,18.6,1.3,0.0,,12.0,0.2,43.0
+313,Pescados e frutos do mar,"Pintado, grelhado",152.0,30.8,2.3,0.0,,69.0,0.5,53.0
+314,Pescados e frutos do mar,"Porquinho, cru",93.0,20.5,0.6,0.0,,26.0,0.4,67.0
+315,Pescados e frutos do mar,"Salmão, filé, com pele, fresco, grelhado",229.0,23.9,14.0,0.0,,29.0,0.5,85.0
+316,Pescados e frutos do mar,"Salmão, sem pele, fresco, cru",170.0,19.3,9.7,0.0,,9.0,0.2,64.0
+317,Pescados e frutos do mar,"Salmão, sem pele, fresco, grelhado",243.0,26.1,14.5,0.0,,15.0,0.4,96.0
+318,Pescados e frutos do mar,"Sardinha, assada",164.0,32.2,3.0,0.0,,438.0,1.3,74.0
+319,Pescados e frutos do mar,"Sardinha, conserva em óleo",285.0,15.9,24.0,0.0,,550.0,3.5,666.0
+320,Pescados e frutos do mar,"Sardinha, frita",257.0,33.4,12.7,0.0,,482.0,1.1,60.0
+321,Pescados e frutos do mar,"Sardinha, inteira, crua",114.0,21.1,2.7,0.0,,167.0,1.3,60.0
+322,Pescados e frutos do mar,"Tucunaré, filé, congelado, cru",88.0,18.0,1.2,0.0,,19.0,0.3,57.0
+323,Carnes e derivados,Apresuntado,129.0,13.5,6.7,2.9,,23.0,0.9,943.0
+324,Carnes e derivados,"Caldo de carne, tablete",241.0,7.8,16.6,15.1,0.6,129.0,0.0,22180.0
+325,Carnes e derivados,"Caldo de galinha, tablete",251.0,6.3,20.4,10.6,11.8,16.0,0.7,22300.0
+326,Carnes e derivados,"Carne, bovina, acém, moído, cozido",212.0,26.7,10.9,0.0,,4.0,2.7,52.0
+327,Carnes e derivados,"Carne, bovina, acém, moído, cru",137.0,19.4,5.9,0.0,,3.0,1.8,49.0
+328,Carnes e derivados,"Carne, bovina, acém, sem gordura, cozido",215.0,27.3,10.9,0.0,,7.0,2.4,56.0
+329,Carnes e derivados,"Carne, bovina, acém, sem gordura, cru",144.0,20.8,6.1,0.0,,5.0,1.5,50.0
+330,Carnes e derivados,"Carne, bovina, almôndegas, cruas",189.0,12.3,11.2,9.8,,22.0,1.6,621.0
+331,Carnes e derivados,"Carne, bovina, almôndegas, fritas",272.0,18.2,15.8,14.3,,27.0,1.9,1030.0
+332,Carnes e derivados,"Carne, bovina, bucho, cozido",133.0,21.6,4.5,0.0,,13.0,0.6,38.0
+333,Carnes e derivados,"Carne, bovina, bucho, cru",137.0,20.5,5.5,0.0,,9.0,0.5,45.0
+334,Carnes e derivados,"Carne, bovina, capa de contra-filé, com gordura, crua",217.0,19.2,15.0,0.0,,6.0,1.5,58.0
+335,Carnes e derivados,"Carne, bovina, capa de contra-filé, com gordura, grelhada",312.0,30.7,20.0,0.0,,7.0,2.6,81.0
+336,Carnes e derivados,"Carne, bovina, capa de contra-filé, sem gordura, crua",131.0,21.5,4.3,0.0,,6.0,2.0,79.0
+337,Carnes e derivados,"Carne, bovina, capa de contra-filé, sem gordura, grelhada",239.0,35.1,10.0,0.0,,9.0,2.8,83.0
+338,Carnes e derivados,"Carne, bovina, charque, cozido",263.0,36.4,11.9,0.0,,15.0,3.5,1443.0
+339,Carnes e derivados,"Carne, bovina, charque, cru",249.0,22.7,16.8,0.0,,15.0,1.5,5875.0
+340,Carnes e derivados,"Carne, bovina, contra-filé, à milanesa",352.0,20.6,24.0,12.2,0.4,15.0,2.9,77.0
+341,Carnes e derivados,"Carne, bovina, contra-filé de costela, cru",202.0,19.8,13.1,0.0,,3.0,1.6,39.0
+342,Carnes e derivados,"Carne, bovina, contra-filé de costela, grelhado",275.0,29.9,16.3,0.0,,4.0,2.8,51.0
+343,Carnes e derivados,"Carne, bovina, contra-filé, com gordura, cru",206.0,21.2,12.8,0.0,,4.0,1.3,44.0
+344,Carnes e derivados,"Carne, bovina, contra-filé, com gordura, grelhado",278.0,32.4,15.5,0.0,,4.0,2.4,57.0
+345,Carnes e derivados,"Carne, bovina, contra-filé, sem gordura, cru",157.0,24.0,6.0,0.0,,4.0,1.7,53.0
+346,Carnes e derivados,"Carne, bovina, contra-filé, sem gordura, grelhado",194.0,35.9,4.5,0.0,,5.0,2.4,58.0
+347,Carnes e derivados,"Carne, bovina, costela, assada",373.0,28.8,27.7,0.0,,28.0,2.2,92.0
+348,Carnes e derivados,"Carne, bovina, costela, crua",358.0,16.7,31.8,0.0,,,1.2,70.0
+349,Carnes e derivados,"Carne, bovina, coxão duro, sem gordura, cozido",217.0,31.9,8.9,0.0,,4.0,1.7,41.0
+350,Carnes e derivados,"Carne, bovina, coxão duro, sem gordura, cru",148.0,21.5,6.2,0.0,,3.0,1.9,49.0
+351,Carnes e derivados,"Carne, bovina, coxão mole, sem gordura, cozido",219.0,32.4,8.9,0.0,,4.0,2.6,44.0
+352,Carnes e derivados,"Carne, bovina, coxão mole, sem gordura, cru",169.0,21.2,8.7,0.0,,3.0,1.9,61.0
+353,Carnes e derivados,"Carne, bovina, cupim, assado",330.0,28.6,23.0,0.0,,8.0,2.7,72.0
+354,Carnes e derivados,"Carne, bovina, cupim, cru",221.0,19.5,15.3,0.0,,4.0,1.1,47.0
+355,Carnes e derivados,"Carne, bovina, fígado, cru",141.0,20.7,5.4,1.1,,4.0,5.6,76.0
+356,Carnes e derivados,"Carne, bovina, fígado, grelhado",225.0,29.9,9.0,4.2,,6.0,5.8,82.0
+357,Carnes e derivados,"Carne, bovina, filé mingnon, sem gordura, cru",143.0,21.6,5.6,0.0,,3.0,1.9,49.0
+358,Carnes e derivados,"Carne, bovina, filé mingnon, sem gordura, grelhado",220.0,32.8,8.8,0.0,,4.0,2.9,58.0
+359,Carnes e derivados,"Carne, bovina, flanco, sem gordura, cozido",196.0,29.4,7.8,0.0,,4.0,2.8,42.0
+360,Carnes e derivados,"Carne, bovina, flanco, sem gordura, cru",141.0,20.0,6.2,0.0,,3.0,1.6,54.0
+361,Carnes e derivados,"Carne, bovina, fraldinha, com gordura, cozida",338.0,24.2,26.0,0.0,,3.0,2.0,39.0
+362,Carnes e derivados,"Carne, bovina, fraldinha, com gordura, crua",221.0,17.6,16.1,0.0,,3.0,1.5,51.0
+363,Carnes e derivados,"Carne, bovina, lagarto, cozido",222.0,32.9,9.1,0.0,,4.0,1.9,48.0
+364,Carnes e derivados,"Carne, bovina, lagarto, cru",135.0,20.5,5.2,0.0,,3.0,1.3,54.0
+365,Carnes e derivados,"Carne, bovina, língua, cozida",315.0,21.4,24.8,0.0,,6.0,2.1,59.0
+366,Carnes e derivados,"Carne, bovina, língua, crua",215.0,17.1,15.8,0.0,,5.0,1.7,73.0
+367,Carnes e derivados,"Carne, bovina, maminha, crua",153.0,20.9,7.0,0.0,,3.0,1.1,37.0
+368,Carnes e derivados,"Carne, bovina, maminha, grelhada",153.0,30.7,2.4,0.0,,4.0,2.4,58.0
+369,Carnes e derivados,"Carne, bovina, miolo de alcatra, sem gordura, cru",163.0,21.6,7.8,0.0,,3.0,2.0,43.0
+370,Carnes e derivados,"Carne, bovina, miolo de alcatra, sem gordura, grelhado",241.0,31.9,11.6,0.0,,5.0,3.2,52.0
+371,Carnes e derivados,"Carne, bovina, músculo, sem gordura, cozido",194.0,31.2,6.7,0.0,,5.0,2.4,62.0
+372,Carnes e derivados,"Carne, bovina, músculo, sem gordura, cru",142.0,21.6,5.5,0.0,,4.0,1.9,66.0
+373,Carnes e derivados,"Carne, bovina, paleta, com gordura, crua",159.0,21.4,7.5,0.0,,4.0,1.8,65.0
+374,Carnes e derivados,"Carne, bovina, paleta, sem gordura, cozida",194.0,29.7,7.4,0.0,,6.0,2.2,58.0
+375,Carnes e derivados,"Carne, bovina, paleta, sem gordura, crua",141.0,21.0,5.7,0.0,,4.0,1.9,66.0
+376,Carnes e derivados,"Carne, bovina, patinho, sem gordura, cru",133.0,21.7,4.5,0.0,,3.0,1.8,49.0
+377,Carnes e derivados,"Carne, bovina, patinho, sem gordura, grelhado",219.0,35.9,7.3,0.0,,5.0,3.0,60.0
+378,Carnes e derivados,"Carne, bovina, peito, sem gordura, cozido",338.0,22.2,27.0,0.0,,4.0,1.6,56.0
+379,Carnes e derivados,"Carne, bovina, peito, sem gordura, cru",259.0,17.6,20.4,0.0,,4.0,1.3,64.0
+380,Carnes e derivados,"Carne, bovina, picanha, com gordura, crua",213.0,18.8,14.7,0.0,,2.0,1.7,38.0
+381,Carnes e derivados,"Carne, bovina, picanha, com gordura, grelhada",289.0,26.4,19.5,0.0,,4.0,3.2,60.0
+382,Carnes e derivados,"Carne, bovina, picanha, sem gordura, crua",134.0,21.3,4.7,0.0,,3.0,2.1,61.0
+383,Carnes e derivados,"Carne, bovina, picanha, sem gordura, grelhada",238.0,31.9,11.3,0.0,,4.0,3.6,61.0
+384,Carnes e derivados,"Carne, bovina, seca, cozida",313.0,26.9,21.9,0.0,,13.0,1.9,1943.0
+385,Carnes e derivados,"Carne, bovina, seca, crua",313.0,19.7,25.4,0.0,,14.0,1.3,4440.0
+386,Carnes e derivados,"Coxinha de frango, frita",283.0,9.6,11.8,34.5,5.0,18.0,1.3,532.0
+387,Carnes e derivados,"Croquete, de carne, cru",246.0,12.0,15.6,13.9,2.5,24.0,2.5,711.0
+388,Carnes e derivados,"Croquete, de carne, frito",347.0,16.9,22.7,18.1,3.1,30.0,2.3,916.0
+389,Carnes e derivados,"Empada de frango, pré-cozida, assada",358.0,6.9,15.6,47.5,2.2,16.0,1.2,525.0
+390,Carnes e derivados,"Empada, de frango, pré-cozida",377.0,7.3,22.9,35.5,2.2,14.0,0.7,771.0
+391,Carnes e derivados,"Frango, asa, com pele, crua",213.0,18.1,15.1,0.0,,11.0,0.6,96.0
+392,Carnes e derivados,"Frango, caipira, inteiro, com pele, cozido",243.0,23.9,15.6,0.0,,17.0,1.7,56.0
+393,Carnes e derivados,"Frango, caipira, inteiro, sem pele, cozido",196.0,29.6,7.7,0.0,,66.0,2.1,53.0
+394,Carnes e derivados,"Frango, coração, cru",222.0,12.6,18.6,0.0,,6.0,4.1,95.0
+395,Carnes e derivados,"Frango, coração, grelhado",207.0,22.4,12.1,0.6,,8.0,6.5,128.0
+396,Carnes e derivados,"Frango, coxa, com pele, assada",215.0,28.5,10.4,0.1,,8.0,1.2,95.0
+397,Carnes e derivados,"Frango, coxa, com pele, crua",161.0,17.1,9.8,0.0,,8.0,0.7,95.0
+398,Carnes e derivados,"Frango, coxa, sem pele, cozida",167.0,26.9,5.8,0.0,,12.0,0.8,64.0
+399,Carnes e derivados,"Frango, coxa, sem pele, crua",120.0,17.8,4.9,0.0,,8.0,0.8,98.0
+400,Carnes e derivados,"Frango, fígado, cru",106.0,17.6,3.5,0.0,,6.0,9.5,82.0
+401,Carnes e derivados,"Frango, filé, à milanesa",221.0,28.5,7.8,7.5,1.1,9.0,1.1,122.0
+402,Carnes e derivados,"Frango, inteiro, com pele, cru",226.0,16.4,17.3,0.0,,6.0,0.6,63.0
+403,Carnes e derivados,"Frango, inteiro, sem pele, assado",187.0,28.0,7.5,0.0,,9.0,0.6,70.0
+404,Carnes e derivados,"Frango, inteiro, sem pele, cozido",170.0,25.0,7.1,0.0,,8.0,0.5,51.0
+405,Carnes e derivados,"Frango, inteiro, sem pele, cru",129.0,20.6,4.6,0.0,,7.0,0.5,73.0
+406,Carnes e derivados,"Frango, peito, com pele, assado",212.0,33.4,7.6,0.0,,8.0,0.5,56.0
+407,Carnes e derivados,"Frango, peito, com pele, cru",149.0,20.8,6.7,0.0,,8.0,0.4,62.0
+408,Carnes e derivados,"Frango, peito, sem pele, cozido",163.0,31.5,3.2,0.0,,6.0,0.3,36.0
+409,Carnes e derivados,"Frango, peito, sem pele, cru",119.0,21.5,3.0,0.0,,7.0,0.4,56.0
+410,Carnes e derivados,"Frango, peito, sem pele, grelhado",159.0,32.0,2.5,0.0,,5.0,0.3,50.0
+411,Carnes e derivados,"Frango, sobrecoxa, com pele, assada",260.0,28.7,15.2,0.0,,11.0,1.2,96.0
+412,Carnes e derivados,"Frango, sobrecoxa, com pele, crua",255.0,15.5,20.9,0.0,,7.0,0.7,68.0
+413,Carnes e derivados,"Frango, sobrecoxa, sem pele, assada",233.0,29.2,12.0,0.0,,12.0,1.2,106.0
+414,Carnes e derivados,"Frango, sobrecoxa, sem pele, crua",162.0,17.6,9.6,0.0,,6.0,0.9,80.0
+415,Carnes e derivados,"Hambúrguer, bovino, cru",215.0,13.2,16.2,4.2,,34.0,1.9,869.0
+416,Carnes e derivados,"Hambúrguer, bovino, frito",258.0,20.0,17.0,6.3,,62.0,3.0,1252.0
+417,Carnes e derivados,"Hambúrguer, bovino, grelhado",210.0,13.2,12.4,11.3,,56.0,2.6,1090.0
+418,Carnes e derivados,"Lingüiça, frango, crua",218.0,14.2,17.4,0.0,,11.0,0.5,1126.0
+419,Carnes e derivados,"Lingüiça, frango, frita",245.0,18.3,18.5,0.0,,15.0,0.8,1374.0
+420,Carnes e derivados,"Lingüiça, frango, grelhada",244.0,18.2,18.4,0.0,,14.0,0.7,1351.0
+421,Carnes e derivados,"Lingüiça, porco, crua",227.0,16.1,17.6,0.0,,6.0,0.4,1176.0
+422,Carnes e derivados,"Lingüiça, porco, frita",280.0,20.5,21.3,0.0,,8.0,0.9,1432.0
+423,Carnes e derivados,"Lingüiça, porco, grelhada",296.0,23.2,21.9,0.0,,8.0,1.0,1456.0
+424,Carnes e derivados,Mortadela,269.0,12.0,21.6,5.8,,67.0,1.5,1212.0
+425,Carnes e derivados,"Peru, congelado, assado",163.0,26.2,5.7,0.0,,14.0,0.6,628.0
+426,Carnes e derivados,"Peru, congelado, cru",94.0,18.1,1.8,0.0,,10.0,0.9,711.0
+427,Carnes e derivados,"Porco, bisteca, crua",164.0,21.5,8.0,0.0,,6.0,0.5,54.0
+428,Carnes e derivados,"Porco, bisteca, frita",311.0,33.7,18.5,0.0,,69.0,0.8,63.0
+429,Carnes e derivados,"Porco, bisteca, grelhada",280.0,28.9,17.4,0.0,,34.0,0.9,51.0
+430,Carnes e derivados,"Porco, costela, assada",402.0,30.2,30.3,0.0,,17.0,1.0,63.0
+431,Carnes e derivados,"Porco, costela, crua",256.0,18.0,19.8,0.0,,15.0,0.9,88.0
+432,Carnes e derivados,"Porco, lombo, assado",210.0,35.7,6.4,0.0,,20.0,0.5,39.0
+433,Carnes e derivados,"Porco, lombo, cru",176.0,22.6,8.8,0.0,,4.0,0.5,53.0
+434,Carnes e derivados,"Porco, orelha, salgada, crua",258.0,18.5,19.9,0.0,,5.0,1.4,616.0
+435,Carnes e derivados,"Porco, pernil, assado",262.0,32.1,13.9,0.0,,18.0,1.3,62.0
+436,Carnes e derivados,"Porco, pernil, cru",186.0,20.1,11.1,0.0,,13.0,0.9,102.0
+437,Carnes e derivados,"Porco, rabo, salgado, cru",377.0,15.6,34.5,0.0,,22.0,0.6,1158.0
+438,Carnes e derivados,"Presunto, com capa de gordura",128.0,14.4,6.8,1.4,,12.0,0.7,1021.0
+439,Carnes e derivados,"Presunto, sem capa de gordura",94.0,14.3,2.7,2.1,,23.0,0.8,1039.0
+440,Carnes e derivados,"Quibe, assado",136.0,14.6,2.7,12.9,1.9,16.0,2.2,40.0
+441,Carnes e derivados,"Quibe, cru",109.0,12.4,1.7,10.8,1.6,12.0,1.7,39.0
+442,Carnes e derivados,"Quibe, frito",254.0,14.9,15.8,12.3,3.0,39.0,2.0,836.0
+443,Carnes e derivados,Salame,398.0,25.8,30.6,2.9,,87.0,1.3,1574.0
+444,Carnes e derivados,"Toucinho, cru",593.0,11.5,60.3,0.0,,2.0,0.4,50.0
+445,Carnes e derivados,"Toucinho, frito",697.0,27.3,64.3,0.0,,9.0,0.9,125.0
+446,Leite e derivados,"Bebida láctea, pêssego",55.0,2.1,1.9,7.6,0.3,89.0,0.0,46.0
+447,Leite e derivados,Creme de Leite,221.0,1.5,22.5,4.5,,83.0,0.3,52.0
+448,Leite e derivados,"Iogurte, natural",51.0,4.1,3.0,1.9,,143.0,0.0,52.0
+449,Leite e derivados,"Iogurte, natural, desnatado",41.0,3.8,0.3,5.8,,157.0,0.0,60.0
+450,Leite e derivados,"Iogurte, sabor abacaxi",,,,,,,,
+451,Leite e derivados,"Iogurte, sabor morango",70.0,2.7,2.3,9.7,0.2,101.0,0.0,38.0
+452,Leite e derivados,"Iogurte, sabor pêssego",68.0,2.5,2.3,9.4,0.7,95.0,0.1,37.0
+453,Leite e derivados,"Leite, condensado",313.0,7.7,6.7,57.0,,246.0,0.1,94.0
+454,Leite e derivados,"Leite, de cabra",66.0,3.1,3.8,5.2,,112.0,0.1,74.0
+455,Leite e derivados,"Leite, de vaca, achocolatado",83.0,2.1,2.2,14.2,0.6,70.0,0.5,72.0
+456,Leite e derivados,"Leite, de vaca, desnatado, pó",362.0,34.7,0.9,53.0,,1363.0,0.9,432.0
+457,Leite e derivados,"Leite, de vaca, desnatado, UHT",,,,,,134.0,0.0,51.0
+458,Leite e derivados,"Leite, de vaca, integral",,,,,,123.0,0.0,64.0
+459,Leite e derivados,"Leite, de vaca, integral, pó",497.0,25.4,26.9,39.2,,890.0,0.5,323.0
+460,Leite e derivados,"Leite, fermentado",70.0,1.9,0.1,15.7,,72.0,0.0,33.0
+461,Leite e derivados,"Queijo, minas, frescal",264.0,17.4,20.2,3.2,,579.0,0.9,31.0
+462,Leite e derivados,"Queijo, minas, meia cura",321.0,21.2,24.6,3.6,,696.0,0.2,501.0
+463,Leite e derivados,"Queijo, mozarela",330.0,22.6,25.2,3.0,,875.0,0.3,581.0
+464,Leite e derivados,"Queijo, parmesão",453.0,35.6,33.5,1.7,,992.0,0.5,1844.0
+465,Leite e derivados,"Queijo, pasteurizado",303.0,9.4,27.4,5.7,,323.0,0.3,780.0
+466,Leite e derivados,"Queijo, petit suisse, morango",121.0,5.8,2.8,18.5,,731.0,0.1,412.0
+467,Leite e derivados,"Queijo, prato",360.0,22.7,29.1,1.9,,940.0,0.3,580.0
+468,Leite e derivados,"Queijo, requeijão, cremoso",257.0,9.6,23.4,2.4,,259.0,0.1,558.0
+469,Leite e derivados,"Queijo, ricota",140.0,12.6,8.1,3.8,,253.0,0.1,283.0
+470,Bebidas (alcoólicas e não alcoólicas),"Bebida isotônica, sabores variados",26.0,0.0,0.0,6.4,,1.0,0.7,44.0
+471,Bebidas (alcoólicas e não alcoólicas),"Café, infusão 10%",9.0,0.7,0.1,1.5,,3.0,0.0,1.0
+472,Bebidas (alcoólicas e não alcoólicas),"Cana, aguardente 1",216.0,,,,,,0.0,3.0
+473,Bebidas (alcoólicas e não alcoólicas),"Cana, caldo de",65.0,0.0,0.0,18.2,0.1,9.0,0.8,0.0
+474,Bebidas (alcoólicas e não alcoólicas),"Cerveja, pilsen 2",41.0,0.6,0.0,3.3,,5.0,0.0,4.0
+475,Bebidas (alcoólicas e não alcoólicas),"Chá, erva-doce, infusão 5%",1.0,0.0,0.0,0.4,,2.0,0.0,1.0
+476,Bebidas (alcoólicas e não alcoólicas),"Chá, mate, infusão 5%",3.0,0.0,0.1,0.6,,1.0,0.0,0.0
+477,Bebidas (alcoólicas e não alcoólicas),"Chá, preto, infusão 5%",2.0,0.0,0.0,0.6,,0.0,0.0,0.0
+478,Bebidas (alcoólicas e não alcoólicas),"Coco, água de",22.0,0.0,0.0,5.3,0.1,19.0,0.0,2.0
+479,Bebidas (alcoólicas e não alcoólicas),"Refrigerante, tipo água tônica",31.0,0.0,0.0,8.0,,1.0,0.0,8.0
+480,Bebidas (alcoólicas e não alcoólicas),"Refrigerante, tipo cola",34.0,0.0,0.0,8.7,,1.0,0.0,7.0
+481,Bebidas (alcoólicas e não alcoólicas),"Refrigerante, tipo guaraná",39.0,0.0,0.0,10.0,,1.0,0.0,9.0
+482,Bebidas (alcoólicas e não alcoólicas),"Refrigerante, tipo laranja",46.0,0.0,0.0,11.8,,2.0,0.0,9.0
+483,Bebidas (alcoólicas e não alcoólicas),"Refrigerante, tipo limão",40.0,0.0,0.0,10.3,,2.0,0.0,9.0
+484,Ovos e derivados,"Omelete, de queijo",268.0,15.6,22.0,0.4,,166.0,1.4,216.0
+485,Ovos e derivados,"Ovo, de codorna, inteiro, cru",177.0,13.7,12.7,0.8,,79.0,3.3,129.0
+486,Ovos e derivados,"Ovo, de galinha, clara, cozida/10minutos",59.0,13.4,0.1,0.0,,6.0,0.1,181.0
+487,Ovos e derivados,"Ovo, de galinha, gema, cozida/10minutos",353.0,15.9,30.8,1.6,,114.0,2.9,45.0
+488,Ovos e derivados,"Ovo, de galinha, inteiro, cozido/10minutos",146.0,13.3,9.5,0.6,,49.0,1.5,146.0
+489,Ovos e derivados,"Ovo, de galinha, inteiro, cru",143.0,13.0,8.9,1.6,,42.0,1.6,168.0
+490,Ovos e derivados,"Ovo, de galinha, inteiro, frito",240.0,15.6,18.6,1.2,,73.0,2.1,166.0
+491,Produtos açucarados,"Achocolatado, pó",401.0,4.2,2.2,91.2,3.9,44.0,5.4,65.0
+492,Produtos açucarados,"Açúcar, cristal",387.0,0.3,0.0,99.6,,8.0,0.0,3.0
+493,Produtos açucarados,"Açúcar, mascavo",369.0,0.8,0.1,94.5,,127.0,8.3,25.0
+494,Produtos açucarados,"Açúcar, refinado",387.0,0.3,0.0,99.5,,4.0,12.0,6.0
+495,Produtos açucarados,"Chocolate, ao leite",540.0,7.2,30.3,59.6,2.2,191.0,1.6,77.0
+496,Produtos açucarados,"Chocolate, ao leite, com castanha do Pará",559.0,7.4,34.2,55.4,2.5,171.0,1.5,64.0
+497,Produtos açucarados,"Chocolate, ao leite, dietético",557.0,6.9,33.8,56.3,2.8,188.0,3.3,85.0
+498,Produtos açucarados,"Chocolate, meio amargo",475.0,4.9,29.9,62.4,4.9,45.0,3.6,9.0
+499,Produtos açucarados,Cocada branca,449.0,1.1,13.6,81.4,3.6,7.0,1.2,29.0
+500,Produtos açucarados,"Doce, de abóbora, cremoso",199.0,0.9,0.2,54.6,2.3,13.0,0.9,0.0
+501,Produtos açucarados,"Doce, de leite, cremoso",306.0,5.5,6.0,59.5,,195.0,0.1,120.0
+502,Produtos açucarados,"Geléia, mocotó, natural",106.0,2.1,0.1,24.2,,4.0,0.1,43.0
+503,Produtos açucarados,Glicose de milho,292.0,0.0,0.0,79.4,,6.0,0.1,59.0
+504,Produtos açucarados,Maria mole,301.0,3.8,0.2,73.6,0.7,13.0,0.4,15.0
+505,Produtos açucarados,"Maria mole, coco queimado",307.0,3.9,0.1,75.1,0.6,19.0,0.5,14.0
+506,Produtos açucarados,Marmelada,257.0,0.4,0.1,70.8,4.1,11.0,0.7,11.0
+507,Produtos açucarados,"Mel, de abelha",309.0,0.0,0.0,84.0,,10.0,0.3,6.0
+508,Produtos açucarados,Melado,297.0,0.0,0.0,76.6,,102.0,5.4,4.0
+509,Produtos açucarados,Quindim,411.0,4.7,24.4,46.3,3.2,37.0,1.4,27.0
+510,Produtos açucarados,Rapadura,352.0,1.0,0.1,90.8,,30.0,4.4,22.0
+511,Miscelâneas,"Café, pó, torrado",419.0,14.7,11.9,65.8,51.2,107.0,8.1,1.0
+512,Miscelâneas,"Capuccino, pó",417.0,11.3,8.6,73.6,2.4,467.0,2.3,382.0
+513,Miscelâneas,"Fermento em pó, químico",90.0,0.5,0.1,43.9,,,,
+514,Miscelâneas,"Fermento, biológico, levedura, tablete",90.0,17.0,1.5,7.7,4.2,18.0,2.6,40.0
+515,Miscelâneas,"Gelatina, sabores variados, pó",380.0,8.9,0.0,89.2,,27.0,0.3,235.0
+516,Miscelâneas,"Sal, dietético",,,,,,,,
+517,Miscelâneas,"Sal, grosso",,,,,,,,
+518,Miscelâneas,Shoyu,61.0,3.3,0.3,11.6,,15.0,0.5,5024.0
+519,Miscelâneas,Tempero a base de sal,21.0,2.7,0.3,2.1,0.6,,,
+520,Outros alimentos industrializados,"Azeitona, preta, conserva",194.0,1.2,20.3,5.5,4.6,59.0,5.5,1567.0
+521,Outros alimentos industrializados,"Azeitona, verde, conserva",137.0,0.9,14.2,4.1,3.8,46.0,0.2,1347.0
+522,Outros alimentos industrializados,"Chantilly, spray, com gordura vegetal",315.0,0.5,27.3,16.9,,2.0,0.0,110.0
+523,Outros alimentos industrializados,"Leite, de coco",166.0,1.0,18.4,2.2,0.7,6.0,0.5,44.0
+524,Outros alimentos industrializados,"Maionese, tradicional com ovos",302.0,0.6,30.5,7.9,,3.0,0.1,787.0
+525,Alimentos preparados,Acarajé,289.0,8.3,19.9,19.1,9.4,124.0,1.9,305.0
+526,Alimentos preparados,Arroz carreteiro,154.0,10.8,7.1,11.6,1.5,13.0,1.0,1622.0
+527,Alimentos preparados,"Baião de dois, arroz e feijão-de-corda",136.0,6.2,3.2,20.4,5.1,33.0,0.6,93.0
+528,Alimentos preparados,Barreado,165.0,18.3,9.5,0.2,0.1,15.0,2.4,48.0
+529,Alimentos preparados,"Bife à cavalo, com contra filé",291.0,23.7,21.1,0.0,,26.0,2.1,83.0
+530,Alimentos preparados,Bolinho de arroz,274.0,8.0,8.3,41.7,2.7,24.0,2.1,59.0
+531,Alimentos preparados,Camarão à baiana,101.0,7.9,6.0,3.2,0.4,43.0,1.4,85.0
+532,Alimentos preparados,"Charuto, de repolho",78.0,6.8,1.1,10.1,1.5,23.0,0.9,12.0
+533,Alimentos preparados,"Cuscuz, de milho, cozido com sal",113.0,2.2,0.7,25.3,2.1,2.0,0.2,248.0
+534,Alimentos preparados,"Cuscuz, paulista",142.0,2.6,4.6,22.5,2.4,14.0,0.3,236.0
+535,Alimentos preparados,"Cuxá, molho",80.0,5.6,3.6,5.7,3.0,105.0,0.9,1344.0
+536,Alimentos preparados,Dobradinha,125.0,19.8,4.4,0.0,,11.0,1.0,29.0
+537,Alimentos preparados,Estrogonofe de carne,173.0,15.0,10.8,3.0,1.1,22.0,2.7,123.0
+538,Alimentos preparados,Estrogonofe de frango,157.0,17.6,8.0,2.6,1.0,25.0,1.5,99.0
+539,Alimentos preparados,Feijão tropeiro mineiro,152.0,10.2,6.8,19.6,3.6,41.0,2.2,365.0
+540,Alimentos preparados,Feijoada,117.0,8.7,6.5,11.6,5.1,32.0,1.3,278.0
+541,Alimentos preparados,"Frango, com açafrão",113.0,9.7,6.2,4.1,0.2,13.0,0.8,29.0
+542,Alimentos preparados,"Macarrão, molho bolognesa",120.0,4.9,0.9,22.5,0.8,11.0,1.4,9.0
+543,Alimentos preparados,Maniçoba,134.0,10.0,8.7,3.4,2.2,66.0,3.2,407.0
+544,Alimentos preparados,Quibebe,86.0,8.6,2.7,6.6,1.7,8.0,0.8,247.0
+545,Alimentos preparados,"Salada, de legumes, com maionese",96.0,1.1,7.0,8.9,2.2,12.0,0.2,228.0
+546,Alimentos preparados,"Salada, de legumes, cozida no vapor",35.0,2.0,0.3,7.1,2.5,33.0,0.4,3.0
+547,Alimentos preparados,"Salpicão, de frango",148.0,13.9,7.8,4.6,0.4,9.0,0.3,248.0
+548,Alimentos preparados,Sarapatel,123.0,18.5,4.4,1.1,1.1,13.0,7.2,216.0
+549,Alimentos preparados,Tabule,57.0,2.0,1.2,10.6,2.1,19.0,0.6,1.0
+550,Alimentos preparados,Tacacá,47.0,7.0,0.4,3.4,0.2,45.0,0.9,1349.0
+551,Alimentos preparados,"Tapioca, com manteiga",348.0,0.1,10.9,63.6,0.0,30.0,0.2,158.0
+552,Alimentos preparados,"Tucupi, com pimenta-de-cheiro",27.0,2.1,0.3,4.7,0.2,28.0,1.1,5.0
+553,Alimentos preparados,Vaca atolada,145.0,5.1,9.3,10.1,2.3,63.0,0.7,26.0
+554,Alimentos preparados,Vatapá,255.0,6.0,23.2,9.7,1.7,47.0,1.4,880.0
+555,Alimentos preparados,Virado à paulista,307.0,10.2,25.6,14.1,2.2,41.0,1.1,346.0
+556,Alimentos preparados,Yakisoba,113.0,7.5,2.6,18.3,1.1,14.0,0.6,794.0
+557,Leguminosas e derivados,"Amendoim, grão, cru",544.0,27.2,43.9,20.3,8.0,0.0,2.5,0.0
+558,Leguminosas e derivados,"Amendoim, torrado, salgado",606.0,22.5,54.0,18.7,7.8,39.0,1.3,376.0
+559,Leguminosas e derivados,"Ervilha, em vagem",88.0,7.5,0.5,14.2,9.7,24.0,1.4,0.0
+560,Leguminosas e derivados,"Ervilha, enlatada, drenada",74.0,4.6,0.4,13.4,5.1,22.0,1.4,372.0
+561,Leguminosas e derivados,"Feijão, carioca, cozido",76.0,4.8,0.5,13.6,8.5,27.0,1.3,2.0
+562,Leguminosas e derivados,"Feijão, carioca, cru",329.0,20.0,1.3,61.2,18.4,123.0,8.0,0.0
+563,Leguminosas e derivados,"Feijão, fradinho, cozido",78.0,5.1,0.6,13.5,7.5,17.0,1.1,1.0
+564,Leguminosas e derivados,"Feijão, fradinho, cru",339.0,20.2,2.4,61.2,23.6,78.0,5.1,10.0
+565,Leguminosas e derivados,"Feijão, jalo, cozido",93.0,6.1,0.5,16.5,13.9,29.0,1.9,1.0
+566,Leguminosas e derivados,"Feijão, jalo, cru",328.0,20.1,0.9,61.5,30.3,98.0,7.0,25.0
+567,Leguminosas e derivados,"Feijão, preto, cozido",77.0,4.5,0.5,14.0,8.4,29.0,1.5,2.0
+568,Leguminosas e derivados,"Feijão, preto, cru",324.0,21.3,1.2,58.8,21.8,111.0,6.5,0.0
+569,Leguminosas e derivados,"Feijão, rajado, cozido",85.0,5.5,0.4,15.3,9.3,29.0,1.4,1.0
+570,Leguminosas e derivados,"Feijão, rajado, cru",326.0,17.3,1.2,62.9,24.0,111.0,18.6,14.0
+571,Leguminosas e derivados,"Feijão, rosinha, cozido",68.0,4.5,0.5,11.8,4.8,19.0,1.2,2.0
+572,Leguminosas e derivados,"Feijão, rosinha, cru",337.0,20.9,1.3,62.2,20.6,68.0,5.3,24.0
+573,Leguminosas e derivados,"Feijão, roxo, cozido",77.0,5.7,0.5,12.9,11.5,23.0,1.4,1.0
+574,Leguminosas e derivados,"Feijão, roxo, cru",331.0,22.2,1.2,60.0,33.8,120.0,6.9,10.0
+575,Leguminosas e derivados,"Grão-de-bico, cru",355.0,21.2,5.4,57.9,12.4,114.0,5.4,5.0
+576,Leguminosas e derivados,"Guandu, cru",344.0,19.0,2.1,64.0,21.3,129.0,1.9,2.0
+577,Leguminosas e derivados,"Lentilha, cozida",93.0,6.3,0.5,16.3,7.9,16.0,1.5,1.0
+578,Leguminosas e derivados,"Lentilha, crua",339.0,23.2,0.8,62.0,16.9,54.0,7.0,0.0
+579,Leguminosas e derivados,"Paçoca, amendoim",487.0,16.0,26.1,52.4,7.3,22.0,1.1,167.0
+580,Leguminosas e derivados,"Pé-de-moleque, amendoim",503.0,13.2,28.0,54.7,3.4,27.0,1.3,16.0
+581,Leguminosas e derivados,"Soja, farinha",404.0,36.0,14.6,38.4,20.2,206.0,13.1,6.0
+582,Leguminosas e derivados,"Soja, extrato solúvel, natural, fluido",39.0,2.4,1.6,4.3,0.4,17.0,0.4,57.0
+583,Leguminosas e derivados,"Soja, extrato solúvel, pó",459.0,35.7,26.2,28.5,7.3,359.0,7.0,83.0
+584,Leguminosas e derivados,"Soja, queijo (tofu)",64.0,6.6,4.0,2.1,0.8,81.0,1.4,1.0
+585,Leguminosas e derivados,"Tremoço, cru",381.0,33.6,10.3,43.8,32.3,177.0,2.8,3.0
+586,Leguminosas e derivados,"Tremoço, em conserva",121.0,11.1,3.8,12.4,14.4,16.0,0.3,1809.0
+587,Nozes e sementes,"Amêndoa, torrada, salgada",581.0,18.6,47.3,29.5,11.6,237.0,3.1,279.0
+588,Nozes e sementes,"Castanha-de-caju, torrada, salgada",570.0,18.5,46.3,29.1,3.7,33.0,5.2,125.0
+589,Nozes e sementes,"Castanha-do-Brasil, crua",643.0,14.5,63.5,15.1,7.9,146.0,2.3,1.0
+590,Nozes e sementes,"Coco, cru",406.0,3.7,42.0,10.4,5.4,6.0,1.8,15.0
+591,Nozes e sementes,"Coco, verde, cru",,,,,,,,
+592,Nozes e sementes,"Farinha, de mesocarpo de babaçu, crua",329.0,1.4,0.2,79.2,17.9,61.0,18.3,12.0
+593,Nozes e sementes,"Gergelim, semente",584.0,21.2,50.4,21.6,11.9,825.0,5.4,3.0
+594,Nozes e sementes,"Linhaça, semente",495.0,14.1,32.3,43.3,33.5,211.0,4.7,9.0
+595,Nozes e sementes,"Pinhão, cozido",174.0,3.0,0.7,43.9,15.6,16.0,0.8,1.0
+596,Nozes e sementes,"Pupunha, cozida",219.0,2.5,12.8,29.6,4.3,28.0,0.5,1.0
+597,Nozes e sementes,"Noz, crua",620.0,14.0,59.4,18.4,7.2,105.0,2.0,5.0

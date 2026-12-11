@@ -1,0 +1,3642 @@
+{
+ "q0001/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C4": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C8": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C9": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C10": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C11": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C12": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0001/C13": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0001/C14": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C3": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C5": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C7": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C8": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C9": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C10": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C11": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0002/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C13": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0002/C14": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0003/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C1": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0004/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0005/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0006/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0007/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0008/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0009/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C1": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C3": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C4": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C8": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C9": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C10": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C11": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0010/C12": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C13": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0010/C14": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0011/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0011/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0012/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0013/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0014/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C1": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C4": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C7": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C8": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C9": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C10": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C11": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0015/C12": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C13": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0015/C14": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C2": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C3": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C5": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C7": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C8": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C9": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C10": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C11": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0016/C12": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C13": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0016/C14": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C4": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C8": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C9": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0017/C10": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C11": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C12": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C13": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0017/C14": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0018/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C3": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0018/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0019/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C4": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0020/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C1": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C2": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C3": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C8": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C9": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0021/C10": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C11": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C12": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C13": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0021/C14": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C1": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C2": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C5": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C7": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C8": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C9": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C10": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C11": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0022/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C13": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0022/C14": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0023/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0024/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0025/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0026/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0027/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0028/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C1": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C3": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0029/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C1": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C6": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C8": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C9": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C10": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0030/C11": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C12": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C13": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0030/C14": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C3": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C5": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C7": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C8": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C9": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C10": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C11": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C12": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0031/C13": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0031/C14": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C3": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0032/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C2": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C3": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C4": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C8": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C9": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C10": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C11": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0033/C12": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C13": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0033/C14": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0034/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0034/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0035/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0036/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C4": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C5": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C7": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C8": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C9": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C10": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C11": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0037/C12": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C13": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0037/C14": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0038/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0039/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0040/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0041/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C1": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C3": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C8": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C9": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C10": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C11": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0042/C13": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0042/C14": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0043/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0043/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C3": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C5": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C7": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C8": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C9": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C10": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C11": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C12": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0044/C13": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0044/C14": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0045/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0046/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0047/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0048/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0049/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C3": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C6": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C8": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C9": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C10": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0050/C11": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C12": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C13": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0050/C14": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C1": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C2": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C3": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C8": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C9": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C10": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C11": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0051/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C13": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0051/C14": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0052/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0052/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C2": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C3": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C4": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C6": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C7": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C8": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C9": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C10": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C11": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0053/C12": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C13": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0053/C14": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0054/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0054/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C3": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0055/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C1": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0056/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C1": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0057/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0058/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0059/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C2": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C3": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C6": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C8": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C9": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C10": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C11": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C12": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0060/C13": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0060/C14": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C1": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0061/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C2": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C4": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C8": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C9": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C10": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C11": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0062/C12": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C13": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0062/C14": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0063/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0063/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0064/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C2": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0065/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C1": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C3": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C5": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C6": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C8": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C9": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C10": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C11": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0066/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C13": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0066/C14": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C4": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C8": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C9": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C10": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0067/C11": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C12": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C13": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0067/C14": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C4": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C5": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0068/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C3": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0069/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C1": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C2": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C4": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C6": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0070/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C1": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0071/C7": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C4": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C6": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0072/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C1": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C4": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C5": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C6": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C7": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C8": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C9": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C10": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0073/C11": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C12": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C13": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0073/C14": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0074/C1": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C3": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C4": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0074/C7": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C2": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C3": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C4": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C6": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0075/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C3": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C4": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C5": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C6": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C7": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C8": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C9": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0076/C10": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C11": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C12": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C13": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0076/C14": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0077/C1": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C2": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C4": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C5": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C6": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0077/C7": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C1": {
+  "method": "rag_dense",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C2": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C3": {
+  "method": "oracle",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C4": {
+  "method": "grep",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C6": {
+  "method": "wiki",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C7": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C8": {
+  "method": "closed_book",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C9": {
+  "method": "cag",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C10": {
+  "method": "rag_hybrid",
+  "generator": "gen_open",
+  "rep": 0
+ },
+ "q0078/C11": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C12": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C13": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0078/C14": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C1": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C2": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C3": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C4": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C5": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C6": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0079/C7": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C1": {
+  "method": "cag",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C2": {
+  "method": "grep",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C3": {
+  "method": "oracle",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C4": {
+  "method": "rag_hybrid",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C5": {
+  "method": "wiki",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C6": {
+  "method": "closed_book",
+  "generator": "gen_prop",
+  "rep": 0
+ },
+ "q0080/C7": {
+  "method": "rag_dense",
+  "generator": "gen_prop",
+  "rep": 0
+ }
+}
